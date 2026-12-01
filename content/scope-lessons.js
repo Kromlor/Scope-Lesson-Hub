@@ -1,7 +1,7 @@
 /* SCOPE lesson content migrated from SCOPE-Perspective-Lab-Warm-Voice.html.
    Edit lessons inside the app (Edit button). This file only seeds a new laptop. */
 window.HUB_CONTENT = {
- "contentVersion": 11,
+ "contentVersion": 12,
  "source": "SCOPE-Perspective-Lab-Warm-Voice.html",
  "lessons": [
   {
@@ -41518,7 +41518,7 @@ window.HUB_CONTENT = {
    ],
    "status": "ready",
    "origin": "SCOPE Perspective Lab (new unit)",
-   "contentRev": 1,
+   "contentRev": 2,
    "media": [],
    "video": {
     "url": "",
@@ -41556,8 +41556,8 @@ window.HUB_CONTENT = {
        "step": "S",
        "heading": "See",
        "inShort": true,
-       "image": "assets/img/scene-class-05.webp",
-       "imageAlt": "Classroom: Mr. Cruz points across the room. Omar sits at a desk and looks at him.",
+       "image": "assets/img/scene-lesson-69.webp",
+       "imageAlt": "Math class: Mr. Cruz holds up a hand to wait; Lily raises her hand; Omar calls out the answer",
        "context": "Mr. Cruz asks the class a math question. He says to think first. Lily raises her hand. Omar shouts the answer.",
        "says": [
         {
@@ -41584,8 +41584,8 @@ window.HUB_CONTENT = {
        "step": "C",
        "heading": "Clues",
        "inShort": true,
-       "image": "assets/img/scene-class-05.webp",
-       "imageAlt": "Classroom: Mr. Cruz points across the room. Omar sits at a desk and looks at him.",
+       "image": "assets/img/scene-lesson-69.webp",
+       "imageAlt": "Math class: Mr. Cruz holds up a hand to wait; Lily raises her hand; Omar calls out the answer",
        "context": "Mr. Cruz asks the class a math question. He says to think first. Lily raises her hand. Omar shouts the answer.",
        "says": [
         {
@@ -41612,8 +41612,8 @@ window.HUB_CONTENT = {
        "step": "O",
        "heading": "Others know",
        "inShort": true,
-       "image": "assets/img/scene-class-05.webp",
-       "imageAlt": "Classroom: Mr. Cruz points across the room. Omar sits at a desk and looks at him.",
+       "image": "assets/img/scene-lesson-69.webp",
+       "imageAlt": "Math class: Mr. Cruz holds up a hand to wait; Lily raises her hand; Omar calls out the answer",
        "context": "Mr. Cruz asks the class a math question. He says to think first. Lily raises her hand. Omar shouts the answer.",
        "says": [
         {
@@ -41640,8 +41640,8 @@ window.HUB_CONTENT = {
        "step": "P",
        "heading": "Possible meanings",
        "inShort": true,
-       "image": "assets/img/scene-class-05.webp",
-       "imageAlt": "Classroom: Mr. Cruz points across the room. Omar sits at a desk and looks at him.",
+       "image": "assets/img/scene-lesson-69.webp",
+       "imageAlt": "Math class: Mr. Cruz holds up a hand to wait; Lily raises her hand; Omar calls out the answer",
        "context": "Mr. Cruz asks the class a math question. He says to think first. Lily raises her hand. Omar shouts the answer.",
        "says": [
         {
@@ -41673,8 +41673,8 @@ window.HUB_CONTENT = {
        "step": "E",
        "heading": "Engage",
        "inShort": true,
-       "image": "assets/img/scene-class-05.webp",
-       "imageAlt": "Classroom: Mr. Cruz points across the room. Omar sits at a desk and looks at him.",
+       "image": "assets/img/scene-lesson-69.webp",
+       "imageAlt": "Math class: Mr. Cruz holds up a hand to wait; Lily raises her hand; Omar calls out the answer",
        "context": "Mr. Cruz asks the class a math question. He says to think first. Lily raises her hand. Omar shouts the answer.",
        "says": [
         {
@@ -41917,7 +41917,7 @@ window.HUB_CONTENT = {
    ],
    "status": "ready",
    "origin": "SCOPE Perspective Lab (new unit)",
-   "contentRev": 1,
+   "contentRev": 2,
    "media": [],
    "video": {
     "url": "",
@@ -41955,8 +41955,8 @@ window.HUB_CONTENT = {
        "step": "S",
        "heading": "See",
        "inShort": true,
-       "image": "assets/img/scene-hall-05.webp",
-       "imageAlt": "Hallway: Omar crosses his arms, frowns, and looks away. Ben shrugs with his palms up and looks confused.",
+       "image": "assets/img/scene-lesson-70.webp",
+       "imageAlt": "School hallway: Ben leans in excitedly and talks; Omar looks away, disappointed, mid-story",
        "context": "Omar tells Ben a story in the hall. Ben cuts in before Omar is done. Now Omar looks away.",
        "says": [
         {
@@ -41983,8 +41983,8 @@ window.HUB_CONTENT = {
        "step": "C",
        "heading": "Clues",
        "inShort": true,
-       "image": "assets/img/scene-hall-05.webp",
-       "imageAlt": "Hallway: Omar crosses his arms, frowns, and looks away. Ben shrugs with his palms up and looks confused.",
+       "image": "assets/img/scene-lesson-70.webp",
+       "imageAlt": "School hallway: Ben leans in excitedly and talks; Omar looks away, disappointed, mid-story",
        "context": "Omar tells Ben a story in the hall. Ben cuts in before Omar is done. Now Omar looks away.",
        "says": [
         {
@@ -42011,8 +42011,8 @@ window.HUB_CONTENT = {
        "step": "O",
        "heading": "Others know",
        "inShort": true,
-       "image": "assets/img/scene-hall-05.webp",
-       "imageAlt": "Hallway: Omar crosses his arms, frowns, and looks away. Ben shrugs with his palms up and looks confused.",
+       "image": "assets/img/scene-lesson-70.webp",
+       "imageAlt": "School hallway: Ben leans in excitedly and talks; Omar looks away, disappointed, mid-story",
        "context": "Omar tells Ben a story in the hall. Ben cuts in before Omar is done. Now Omar looks away.",
        "says": [
         {
@@ -42039,8 +42039,8 @@ window.HUB_CONTENT = {
        "step": "P",
        "heading": "Possible meanings",
        "inShort": true,
-       "image": "assets/img/scene-hall-05.webp",
-       "imageAlt": "Hallway: Omar crosses his arms, frowns, and looks away. Ben shrugs with his palms up and looks confused.",
+       "image": "assets/img/scene-lesson-70.webp",
+       "imageAlt": "School hallway: Ben leans in excitedly and talks; Omar looks away, disappointed, mid-story",
        "context": "Omar tells Ben a story in the hall. Ben cuts in before Omar is done. Now Omar looks away.",
        "says": [
         {
@@ -42072,8 +42072,8 @@ window.HUB_CONTENT = {
        "step": "E",
        "heading": "Engage",
        "inShort": true,
-       "image": "assets/img/scene-hall-05.webp",
-       "imageAlt": "Hallway: Omar crosses his arms, frowns, and looks away. Ben shrugs with his palms up and looks confused.",
+       "image": "assets/img/scene-lesson-70.webp",
+       "imageAlt": "School hallway: Ben leans in excitedly and talks; Omar looks away, disappointed, mid-story",
        "context": "Omar tells Ben a story in the hall. Ben cuts in before Omar is done. Now Omar looks away.",
        "says": [
         {
@@ -42308,7 +42308,7 @@ window.HUB_CONTENT = {
    ],
    "status": "ready",
    "origin": "SCOPE Perspective Lab (new unit)",
-   "contentRev": 1,
+   "contentRev": 2,
    "media": [],
    "video": {
     "url": "",
@@ -42345,8 +42345,8 @@ window.HUB_CONTENT = {
        "step": "S",
        "heading": "See",
        "inShort": true,
-       "image": "assets/img/scene-class-04.webp",
-       "imageAlt": "Classroom: Ben stands alone with his hand on his chin, thinking.",
+       "image": "assets/img/scene-lesson-71.webp",
+       "imageAlt": "Classroom: Mr. Cruz counts steps on his fingers; Ben squeezes his fist and holds in his idea, a sticky note by his hand",
        "context": "Mr. Cruz is explaining the steps for a project. Ben thinks of a great idea. He wants to say it right now.",
        "says": [
         {
@@ -42370,8 +42370,8 @@ window.HUB_CONTENT = {
        "step": "C",
        "heading": "Clues",
        "inShort": true,
-       "image": "assets/img/scene-class-04.webp",
-       "imageAlt": "Classroom: Ben stands alone with his hand on his chin, thinking.",
+       "image": "assets/img/scene-lesson-71.webp",
+       "imageAlt": "Classroom: Mr. Cruz counts steps on his fingers; Ben squeezes his fist and holds in his idea, a sticky note by his hand",
        "context": "Mr. Cruz is explaining the steps for a project. Ben thinks of a great idea. He wants to say it right now.",
        "says": [
         {
@@ -42395,8 +42395,8 @@ window.HUB_CONTENT = {
        "step": "O",
        "heading": "Others know",
        "inShort": true,
-       "image": "assets/img/scene-class-04.webp",
-       "imageAlt": "Classroom: Ben stands alone with his hand on his chin, thinking.",
+       "image": "assets/img/scene-lesson-71.webp",
+       "imageAlt": "Classroom: Mr. Cruz counts steps on his fingers; Ben squeezes his fist and holds in his idea, a sticky note by his hand",
        "context": "Mr. Cruz is explaining the steps for a project. Ben thinks of a great idea. He wants to say it right now.",
        "says": [
         {
@@ -42420,8 +42420,8 @@ window.HUB_CONTENT = {
        "step": "P",
        "heading": "Possible meanings",
        "inShort": true,
-       "image": "assets/img/scene-class-04.webp",
-       "imageAlt": "Classroom: Ben stands alone with his hand on his chin, thinking.",
+       "image": "assets/img/scene-lesson-71.webp",
+       "imageAlt": "Classroom: Mr. Cruz counts steps on his fingers; Ben squeezes his fist and holds in his idea, a sticky note by his hand",
        "context": "Mr. Cruz is explaining the steps for a project. Ben thinks of a great idea. He wants to say it right now.",
        "says": [
         {
@@ -42450,8 +42450,8 @@ window.HUB_CONTENT = {
        "step": "E",
        "heading": "Engage",
        "inShort": true,
-       "image": "assets/img/scene-class-04.webp",
-       "imageAlt": "Classroom: Ben stands alone with his hand on his chin, thinking.",
+       "image": "assets/img/scene-lesson-71.webp",
+       "imageAlt": "Classroom: Mr. Cruz counts steps on his fingers; Ben squeezes his fist and holds in his idea, a sticky note by his hand",
        "context": "Mr. Cruz is explaining the steps for a project. Ben thinks of a great idea. He wants to say it right now.",
        "says": [
         {
@@ -42690,7 +42690,7 @@ window.HUB_CONTENT = {
    ],
    "status": "ready",
    "origin": "SCOPE Perspective Lab (new unit)",
-   "contentRev": 1,
+   "contentRev": 2,
    "media": [],
    "video": {
     "url": "",
@@ -42727,8 +42727,8 @@ window.HUB_CONTENT = {
        "step": "S",
        "heading": "See",
        "inShort": true,
-       "image": "assets/img/scene-class-10.webp",
-       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits at a desk, chin on her hand, looking confused.",
+       "image": "assets/img/scene-lesson-72.webp",
+       "imageAlt": "Math class: Mr. Cruz writes on the board with his back turned; Rosa raises her hand, looking unsure",
        "context": "Mr. Cruz is teaching a math problem. Rosa is lost. She raises her hand. Mr. Cruz keeps going.",
        "says": [
         {
@@ -42752,8 +42752,8 @@ window.HUB_CONTENT = {
        "step": "C",
        "heading": "Clues",
        "inShort": true,
-       "image": "assets/img/scene-class-10.webp",
-       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits at a desk, chin on her hand, looking confused.",
+       "image": "assets/img/scene-lesson-72.webp",
+       "imageAlt": "Math class: Mr. Cruz writes on the board with his back turned; Rosa raises her hand, looking unsure",
        "context": "Mr. Cruz is teaching a math problem. Rosa is lost. She raises her hand. Mr. Cruz keeps going.",
        "says": [
         {
@@ -42777,8 +42777,8 @@ window.HUB_CONTENT = {
        "step": "O",
        "heading": "Others know",
        "inShort": true,
-       "image": "assets/img/scene-class-10.webp",
-       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits at a desk, chin on her hand, looking confused.",
+       "image": "assets/img/scene-lesson-72.webp",
+       "imageAlt": "Math class: Mr. Cruz writes on the board with his back turned; Rosa raises her hand, looking unsure",
        "context": "Mr. Cruz is teaching a math problem. Rosa is lost. She raises her hand. Mr. Cruz keeps going.",
        "says": [
         {
@@ -42802,8 +42802,8 @@ window.HUB_CONTENT = {
        "step": "P",
        "heading": "Possible meanings",
        "inShort": true,
-       "image": "assets/img/scene-class-10.webp",
-       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits at a desk, chin on her hand, looking confused.",
+       "image": "assets/img/scene-lesson-72.webp",
+       "imageAlt": "Math class: Mr. Cruz writes on the board with his back turned; Rosa raises her hand, looking unsure",
        "context": "Mr. Cruz is teaching a math problem. Rosa is lost. She raises her hand. Mr. Cruz keeps going.",
        "says": [
         {
@@ -42832,8 +42832,8 @@ window.HUB_CONTENT = {
        "step": "E",
        "heading": "Engage",
        "inShort": true,
-       "image": "assets/img/scene-class-10.webp",
-       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits at a desk, chin on her hand, looking confused.",
+       "image": "assets/img/scene-lesson-72.webp",
+       "imageAlt": "Math class: Mr. Cruz writes on the board with his back turned; Rosa raises her hand, looking unsure",
        "context": "Mr. Cruz is teaching a math problem. Rosa is lost. She raises her hand. Mr. Cruz keeps going.",
        "says": [
         {
@@ -43086,7 +43086,7 @@ window.HUB_CONTENT = {
    ],
    "status": "ready",
    "origin": "SCOPE Perspective Lab (new unit)",
-   "contentRev": 1,
+   "contentRev": 2,
    "media": [],
    "video": {
     "url": "",
@@ -43123,8 +43123,8 @@ window.HUB_CONTENT = {
        "step": "S",
        "heading": "See",
        "inShort": true,
-       "image": "assets/img/scene-cafe-09.webp",
-       "imageAlt": "Lunch table: Omar sits with arms crossed. Jay smiles and eats pizza.",
+       "image": "assets/img/scene-lesson-73.webp",
+       "imageAlt": "Cafeteria: Jay tells a big basketball story with his arms out; Omar waits holding a phone with a puppy photo",
        "context": "Lunch time. Jay tells Omar about his basketball game. Omar has big news too. He wants to tell it now.",
        "says": [
         {
@@ -43148,8 +43148,8 @@ window.HUB_CONTENT = {
        "step": "C",
        "heading": "Clues",
        "inShort": true,
-       "image": "assets/img/scene-cafe-09.webp",
-       "imageAlt": "Lunch table: Omar sits with arms crossed. Jay smiles and eats pizza.",
+       "image": "assets/img/scene-lesson-73.webp",
+       "imageAlt": "Cafeteria: Jay tells a big basketball story with his arms out; Omar waits holding a phone with a puppy photo",
        "context": "Lunch time. Jay tells Omar about his basketball game. Omar has big news too. He wants to tell it now.",
        "says": [
         {
@@ -43179,8 +43179,8 @@ window.HUB_CONTENT = {
        "step": "O",
        "heading": "Others know",
        "inShort": true,
-       "image": "assets/img/scene-cafe-09.webp",
-       "imageAlt": "Lunch table: Omar sits with arms crossed. Jay smiles and eats pizza.",
+       "image": "assets/img/scene-lesson-73.webp",
+       "imageAlt": "Cafeteria: Jay tells a big basketball story with his arms out; Omar waits holding a phone with a puppy photo",
        "context": "Lunch time. Jay tells Omar about his basketball game. Omar has big news too. He wants to tell it now.",
        "says": [
         {
@@ -43204,8 +43204,8 @@ window.HUB_CONTENT = {
        "step": "P",
        "heading": "Possible meanings",
        "inShort": false,
-       "image": "assets/img/scene-cafe-09.webp",
-       "imageAlt": "Lunch table: Omar sits with arms crossed. Jay smiles and eats pizza.",
+       "image": "assets/img/scene-lesson-73.webp",
+       "imageAlt": "Cafeteria: Jay tells a big basketball story with his arms out; Omar waits holding a phone with a puppy photo",
        "context": "Lunch time. Jay tells Omar about his basketball game. Omar has big news too. He wants to tell it now.",
        "says": [
         {
@@ -43233,8 +43233,8 @@ window.HUB_CONTENT = {
        "step": "E",
        "heading": "Engage",
        "inShort": true,
-       "image": "assets/img/scene-cafe-09.webp",
-       "imageAlt": "Lunch table: Omar sits with arms crossed. Jay smiles and eats pizza.",
+       "image": "assets/img/scene-lesson-73.webp",
+       "imageAlt": "Cafeteria: Jay tells a big basketball story with his arms out; Omar waits holding a phone with a puppy photo",
        "context": "Lunch time. Jay tells Omar about his basketball game. Omar has big news too. He wants to tell it now.",
        "says": [
         {
@@ -43478,7 +43478,7 @@ window.HUB_CONTENT = {
    ],
    "status": "ready",
    "origin": "SCOPE Perspective Lab (new unit)",
-   "contentRev": 1,
+   "contentRev": 2,
    "media": [],
    "video": {
     "url": "",
@@ -43528,7 +43528,9 @@ window.HUB_CONTENT = {
        "question": "What is happening?",
        "sampleAnswer": "Zoe is telling Ava about her sick dog. Ben cuts in about a game.",
        "hint": "What is Zoe talking about? What does Ben do?",
-       "id": "s74-core-02"
+       "id": "s74-core-02",
+       "image": "assets/img/scene-lesson-74.webp",
+       "imageAlt": "School hallway: Zoe looks sad while Ava comforts her; Ben walks up grinning and talking about a game"
       },
       {
        "role": "explore",
@@ -43550,7 +43552,9 @@ window.HUB_CONTENT = {
        "question": "What clues show Zoe was not done?",
        "sampleAnswer": "She stopped in the middle of a sentence. She was talking about something sad.",
        "hint": "Look at how Zoe's words end.",
-       "id": "s74-core-03"
+       "id": "s74-core-03",
+       "image": "assets/img/scene-lesson-74.webp",
+       "imageAlt": "School hallway: Zoe looks sad while Ava comforts her; Ben walks up grinning and talking about a game"
       },
       {
        "role": "explore",
@@ -43572,7 +43576,9 @@ window.HUB_CONTENT = {
        "question": "Ben did not know about the dog. How might Zoe feel now?",
        "sampleAnswer": "Cut off. Maybe sad that no one is listening.",
        "hint": "Zoe was sharing something hard. Then Ben cut in.",
-       "id": "s74-core-04"
+       "id": "s74-core-04",
+       "image": "assets/img/scene-lesson-74.webp",
+       "imageAlt": "School hallway: Zoe looks sad while Ava comforts her; Ben walks up grinning and talking about a game"
       },
       {
        "role": "explore",
@@ -43598,7 +43604,9 @@ window.HUB_CONTENT = {
         "He did not know it was sad news."
        ],
        "hint": "Think about what Ben saw and felt.",
-       "id": "s74-core-05"
+       "id": "s74-core-05",
+       "image": "assets/img/scene-lesson-74.webp",
+       "imageAlt": "School hallway: Zoe looks sad while Ava comforts her; Ben walks up grinning and talking about a game"
       },
       {
        "role": "explore",
@@ -43620,7 +43628,9 @@ window.HUB_CONTENT = {
        "question": "What can Ben say and do to fix it?",
        "sampleAnswer": "“Oops, sorry. Go ahead.” Then listen until Zoe is done.",
        "hint": "What words fix it? What does Ben do after?",
-       "id": "s74-core-06"
+       "id": "s74-core-06",
+       "image": "assets/img/scene-lesson-74.webp",
+       "imageAlt": "School hallway: Zoe looks sad while Ava comforts her; Ben walks up grinning and talking about a game"
       },
       {
        "role": "discussion",
@@ -43845,7 +43855,7 @@ window.HUB_CONTENT = {
    ],
    "status": "ready",
    "origin": "SCOPE Perspective Lab (new unit)",
-   "contentRev": 1,
+   "contentRev": 2,
    "media": [],
    "video": {
     "url": "",
@@ -43881,8 +43891,8 @@ window.HUB_CONTENT = {
        "step": "S",
        "heading": "See",
        "inShort": true,
-       "image": "assets/img/scene-outside-02.webp",
-       "imageAlt": "Outside school: Jay and Omar laugh at Jay's phone. Kai stands nearby with his hands in his pockets.",
+       "image": "assets/img/scene-lesson-75.webp",
+       "imageAlt": "Outside by the bike rack: Jay shows Omar his phone and talks on and on; Kai stands beside them waiting for a turn",
        "context": "After school. Jay shows Omar videos from his weekend. Jay talks and talks. Kai stands with them. He has not had a turn.",
        "says": [
         {
@@ -43906,8 +43916,8 @@ window.HUB_CONTENT = {
        "step": "C",
        "heading": "Clues",
        "inShort": true,
-       "image": "assets/img/scene-outside-02.webp",
-       "imageAlt": "Outside school: Jay and Omar laugh at Jay's phone. Kai stands nearby with his hands in his pockets.",
+       "image": "assets/img/scene-lesson-75.webp",
+       "imageAlt": "Outside by the bike rack: Jay shows Omar his phone and talks on and on; Kai stands beside them waiting for a turn",
        "context": "After school. Jay shows Omar videos from his weekend. Jay talks and talks. Kai stands with them. He has not had a turn.",
        "says": [
         {
@@ -43937,8 +43947,8 @@ window.HUB_CONTENT = {
        "step": "O",
        "heading": "Others know",
        "inShort": true,
-       "image": "assets/img/scene-outside-02.webp",
-       "imageAlt": "Outside school: Jay and Omar laugh at Jay's phone. Kai stands nearby with his hands in his pockets.",
+       "image": "assets/img/scene-lesson-75.webp",
+       "imageAlt": "Outside by the bike rack: Jay shows Omar his phone and talks on and on; Kai stands beside them waiting for a turn",
        "context": "After school. Jay shows Omar videos from his weekend. Jay talks and talks. Kai stands with them. He has not had a turn.",
        "says": [
         {
@@ -43962,8 +43972,8 @@ window.HUB_CONTENT = {
        "step": "P",
        "heading": "Possible meanings",
        "inShort": true,
-       "image": "assets/img/scene-outside-02.webp",
-       "imageAlt": "Outside school: Jay and Omar laugh at Jay's phone. Kai stands nearby with his hands in his pockets.",
+       "image": "assets/img/scene-lesson-75.webp",
+       "imageAlt": "Outside by the bike rack: Jay shows Omar his phone and talks on and on; Kai stands beside them waiting for a turn",
        "context": "After school. Jay shows Omar videos from his weekend. Jay talks and talks. Kai stands with them. He has not had a turn.",
        "says": [
         {
@@ -43992,8 +44002,8 @@ window.HUB_CONTENT = {
        "step": "E",
        "heading": "Engage",
        "inShort": true,
-       "image": "assets/img/scene-outside-02.webp",
-       "imageAlt": "Outside school: Jay and Omar laugh at Jay's phone. Kai stands nearby with his hands in his pockets.",
+       "image": "assets/img/scene-lesson-75.webp",
+       "imageAlt": "Outside by the bike rack: Jay shows Omar his phone and talks on and on; Kai stands beside them waiting for a turn",
        "context": "After school. Jay shows Omar videos from his weekend. Jay talks and talks. Kai stands with them. He has not had a turn.",
        "says": [
         {
@@ -44236,7 +44246,7 @@ window.HUB_CONTENT = {
    ],
    "status": "ready",
    "origin": "SCOPE Perspective Lab (new unit)",
-   "contentRev": 1,
+   "contentRev": 2,
    "media": [],
    "video": {
     "url": "",
@@ -44272,8 +44282,8 @@ window.HUB_CONTENT = {
        "step": "S",
        "heading": "See",
        "inShort": true,
-       "image": "assets/img/scene-class-10.webp",
-       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits with her chin on her hand, confused.",
+       "image": "assets/img/scene-lesson-76.webp",
+       "imageAlt": "Math class: Mr. Cruz teaches at the board; Rosa thinks hard; Kai covers his mouth to hold in the answer",
        "context": "Math class. Mr. Cruz is teaching. Rosa is stuck and still thinking. Kai knows the answer. He wants to shout it out.",
        "says": [
         {
@@ -44297,8 +44307,8 @@ window.HUB_CONTENT = {
        "step": "C",
        "heading": "Clues",
        "inShort": true,
-       "image": "assets/img/scene-class-10.webp",
-       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits with her chin on her hand, confused.",
+       "image": "assets/img/scene-lesson-76.webp",
+       "imageAlt": "Math class: Mr. Cruz teaches at the board; Rosa thinks hard; Kai covers his mouth to hold in the answer",
        "context": "Math class. Mr. Cruz is teaching. Rosa is stuck and still thinking. Kai knows the answer. He wants to shout it out.",
        "says": [
         {
@@ -44322,8 +44332,8 @@ window.HUB_CONTENT = {
        "step": "O",
        "heading": "Others know",
        "inShort": false,
-       "image": "assets/img/scene-class-10.webp",
-       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits with her chin on her hand, confused.",
+       "image": "assets/img/scene-lesson-76.webp",
+       "imageAlt": "Math class: Mr. Cruz teaches at the board; Rosa thinks hard; Kai covers his mouth to hold in the answer",
        "context": "Math class. Mr. Cruz is teaching. Rosa is stuck and still thinking. Kai knows the answer. He wants to shout it out.",
        "says": [
         {
@@ -44347,8 +44357,8 @@ window.HUB_CONTENT = {
        "step": "P",
        "heading": "Possible meanings",
        "inShort": true,
-       "image": "assets/img/scene-class-10.webp",
-       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits with her chin on her hand, confused.",
+       "image": "assets/img/scene-lesson-76.webp",
+       "imageAlt": "Math class: Mr. Cruz teaches at the board; Rosa thinks hard; Kai covers his mouth to hold in the answer",
        "context": "Math class. Mr. Cruz is teaching. Rosa is stuck and still thinking. Kai knows the answer. He wants to shout it out.",
        "says": [
         {
@@ -44376,8 +44386,8 @@ window.HUB_CONTENT = {
        "step": "E",
        "heading": "Engage",
        "inShort": true,
-       "image": "assets/img/scene-class-10.webp",
-       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits with her chin on her hand, confused.",
+       "image": "assets/img/scene-lesson-76.webp",
+       "imageAlt": "Math class: Mr. Cruz teaches at the board; Rosa thinks hard; Kai covers his mouth to hold in the answer",
        "context": "Math class. Mr. Cruz is teaching. Rosa is stuck and still thinking. Kai knows the answer. He wants to shout it out.",
        "says": [
         {

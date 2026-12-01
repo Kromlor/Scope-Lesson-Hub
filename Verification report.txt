@@ -232,3 +232,5 @@ UPDATE: UNIT 12 BLURTING & INTERRUPTING (December 1, 2026) · v2.6
   per lesson on the S-C-O-P-E cards except Lesson 6). New writing: please read through before use.
 - Tests: all 77 lessons previewed (1,234 cards) with no errors; hints checked on all new cards; an older
   laptop gets the new unit; Go to a lesson lists Unit 12 with Lessons 1–8.
+- Pictures added (December 1, 2026): new scenes for all 8 Unit 12 lessons (made in ChatGPT from prompts), on
+  each lesson's S-C-O-P-E cards. All load; all lessons still preview with no errors.
