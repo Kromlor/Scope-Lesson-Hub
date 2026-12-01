@@ -1,7 +1,7 @@
 /* SCOPE lesson content migrated from SCOPE-Perspective-Lab-Warm-Voice.html.
    Edit lessons inside the app (Edit button). This file only seeds a new laptop. */
 window.HUB_CONTENT = {
- "contentVersion": 10,
+ "contentVersion": 11,
  "source": "SCOPE-Perspective-Lab-Warm-Voice.html",
  "lessons": [
   {
@@ -41502,6 +41502,3107 @@ window.HUB_CONTENT = {
     }
    ],
    "cover": null
+  },
+  {
+   "id": "scope-69",
+   "number": 69,
+   "title": "What is blurting?",
+   "unit": "SCOPE Unit 12: Blurting & Interrupting",
+   "program": "SCOPE",
+   "skill": "Noticing blurting and how it lands",
+   "goal": "I can tell what blurting is and use Stop – Think – Wait.",
+   "slpNotes": "This lesson opens the blurting and interrupting unit. Blurting means calling out an answer or comment without waiting for a turn. Keep the tone kind: everyone blurts sometimes, and it usually comes from a good place (excited, knows the answer, worried about forgetting). The perspective point is how it lands for others: classmates lose their thinking time and the teacher loses the plan. Introduce Stop – Think – Wait and have the student say the three words with you. Act out the blurt lines with real energy so the student hears what one sounds like.\n\nAccept reasonable interpretations supported by the clues. Faces, bodies, and tone are possible clues, not proof. Asking the person is always a valid strategy.",
+   "standards": [
+    "C.2",
+    "C.6"
+   ],
+   "status": "ready",
+   "origin": "SCOPE Perspective Lab (new unit)",
+   "contentRev": 1,
+   "media": [],
+   "video": {
+    "url": "",
+    "title": "",
+    "description": "",
+    "pauseNotes": ""
+   },
+   "sets": [
+    {
+     "id": "core",
+     "name": "Core lesson",
+     "cards": [
+      {
+       "id": "s69-core-01",
+       "role": "warmup",
+       "heading": "Warm-up",
+       "inShort": false,
+       "kind": "choice",
+       "question": "In class, who decides whose turn it is to talk?",
+       "choices": [
+        "Whoever is the loudest",
+        "The teacher",
+        "Whoever is the fastest"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "In class, the teacher picks who talks. That way everyone gets a turn.",
+       "hint": "Who runs the class?"
+      },
+      {
+       "id": "s69-core-02",
+       "role": "explore",
+       "kind": "open",
+       "step": "S",
+       "heading": "See",
+       "inShort": true,
+       "image": "assets/img/scene-class-05.webp",
+       "imageAlt": "Classroom: Mr. Cruz points across the room. Omar sits at a desk and looks at him.",
+       "context": "Mr. Cruz asks the class a math question. He says to think first. Lily raises her hand. Omar shouts the answer.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "What is 6 times 7? Take a moment to think."
+        },
+        {
+         "who": "Omar",
+         "text": "42!"
+        },
+        {
+         "who": "Mr. Cruz",
+         "text": "Omar, wait please. I am calling on Lily."
+        }
+       ],
+       "question": "What is happening?",
+       "sampleAnswer": "Mr. Cruz asks a question. Omar shouts the answer. Lily had her hand up.",
+       "hint": "Listen to what Mr. Cruz asks. Then listen to Omar."
+      },
+      {
+       "id": "s69-core-03",
+       "role": "explore",
+       "kind": "open",
+       "step": "C",
+       "heading": "Clues",
+       "inShort": true,
+       "image": "assets/img/scene-class-05.webp",
+       "imageAlt": "Classroom: Mr. Cruz points across the room. Omar sits at a desk and looks at him.",
+       "context": "Mr. Cruz asks the class a math question. He says to think first. Lily raises her hand. Omar shouts the answer.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "What is 6 times 7? Take a moment to think."
+        },
+        {
+         "who": "Omar",
+         "text": "42!"
+        },
+        {
+         "who": "Mr. Cruz",
+         "text": "Omar, wait please. I am calling on Lily."
+        }
+       ],
+       "question": "What clues show it was not Omar's turn?",
+       "sampleAnswer": "Mr. Cruz said to think first. Lily had her hand up. Mr. Cruz did not call on Omar.",
+       "hint": "What did Mr. Cruz say to do first? Whose hand was up?"
+      },
+      {
+       "id": "s69-core-04",
+       "role": "explore",
+       "kind": "open",
+       "step": "O",
+       "heading": "Others know",
+       "inShort": true,
+       "image": "assets/img/scene-class-05.webp",
+       "imageAlt": "Classroom: Mr. Cruz points across the room. Omar sits at a desk and looks at him.",
+       "context": "Mr. Cruz asks the class a math question. He says to think first. Lily raises her hand. Omar shouts the answer.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "What is 6 times 7? Take a moment to think."
+        },
+        {
+         "who": "Omar",
+         "text": "42!"
+        },
+        {
+         "who": "Mr. Cruz",
+         "text": "Omar, wait please. I am calling on Lily."
+        }
+       ],
+       "question": "How might Lily and the class feel?",
+       "sampleAnswer": "Lily may feel her turn got taken. The class lost time to think.",
+       "hint": "Lily was ready to answer. What happened to her turn?"
+      },
+      {
+       "id": "s69-core-05",
+       "role": "explore",
+       "kind": "open",
+       "step": "P",
+       "heading": "Possible meanings",
+       "inShort": true,
+       "image": "assets/img/scene-class-05.webp",
+       "imageAlt": "Classroom: Mr. Cruz points across the room. Omar sits at a desk and looks at him.",
+       "context": "Mr. Cruz asks the class a math question. He says to think first. Lily raises her hand. Omar shouts the answer.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "What is 6 times 7? Take a moment to think."
+        },
+        {
+         "who": "Omar",
+         "text": "42!"
+        },
+        {
+         "who": "Mr. Cruz",
+         "text": "Omar, wait please. I am calling on Lily."
+        }
+       ],
+       "question": "Why might Omar blurt? Give 2 ideas.",
+       "sampleIdeas": [
+        "He was excited to know it.",
+        "He did not want to forget.",
+        "He did not notice Lily's hand."
+       ],
+       "bestIdea": 0,
+       "hint": "Think of a good reason. Omar is not trying to be mean."
+      },
+      {
+       "id": "s69-core-06",
+       "role": "explore",
+       "kind": "open",
+       "step": "E",
+       "heading": "Engage",
+       "inShort": true,
+       "image": "assets/img/scene-class-05.webp",
+       "imageAlt": "Classroom: Mr. Cruz points across the room. Omar sits at a desk and looks at him.",
+       "context": "Mr. Cruz asks the class a math question. He says to think first. Lily raises her hand. Omar shouts the answer.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "What is 6 times 7? Take a moment to think."
+        },
+        {
+         "who": "Omar",
+         "text": "42!"
+        },
+        {
+         "who": "Mr. Cruz",
+         "text": "Omar, wait please. I am calling on Lily."
+        }
+       ],
+       "question": "What can Omar do next time?",
+       "sampleAnswer": "Stop – Think – Wait. Stop, think “Is it my turn?”, and wait to be called on.",
+       "hint": "Say the three steps: Stop, Think, ...?"
+      },
+      {
+       "id": "s69-core-07",
+       "role": "discussion",
+       "kind": "open",
+       "heading": "Talk it through",
+       "inShort": true,
+       "question": "Tell about a time you blurted, or someone else did.",
+       "prompts": [
+        "How did the other people feel?"
+       ],
+       "starters": [
+        "One time I…",
+        "I blurted because…",
+        "The other kids felt…",
+        "Next time I can…"
+       ]
+      },
+      {
+       "id": "s69-core-08",
+       "role": "practice",
+       "heading": "Blurt or not?",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Listen. Is this a blurt?",
+       "line": "Ooh! I know! It's Texas!",
+       "needsModeling": true,
+       "modeling": {
+        "say": "Excited blurt",
+        "how": "Loud and fast. Bounce in your seat. Do not raise your hand."
+       },
+       "context": "Mr. Cruz asks the class a question. He says, “Hands up, please.” Jay calls out.",
+       "choices": [
+        "Yes. Jay called out without a turn.",
+        "No. Jay waited his turn."
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Mr. Cruz asked for hands up. Jay called out instead. That is a blurt.",
+       "hint": "Did Jay raise his hand and wait?"
+      },
+      {
+       "id": "s69-core-09",
+       "role": "practice",
+       "heading": "Blurt or not?",
+       "inShort": true,
+       "kind": "sort",
+       "question": "Blurt or not a blurt? Tap a card, then tap a box.",
+       "sort": {
+        "bins": [
+         "Blurt",
+         "Not a blurt"
+        ],
+        "items": [
+         {
+          "text": "Shouting the answer before the teacher calls on you",
+          "bin": 0
+         },
+         {
+          "text": "Raising your hand and waiting",
+          "bin": 1
+         },
+         {
+          "text": "Saying “That's easy!” during a test",
+          "bin": 0
+         },
+         {
+          "text": "Answering when the teacher says your name",
+          "bin": 1
+         },
+         {
+          "text": "Calling out a joke while the teacher talks",
+          "bin": 0
+         }
+        ]
+       },
+       "explanation": "A blurt is talking out when it is not your turn. Waiting or being called on is not a blurt.",
+       "hint": "Was it the person's turn to talk?"
+      },
+      {
+       "id": "s69-core-10",
+       "role": "practice",
+       "heading": "Blurt or not?",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Ava blurts the answer. Rosa was still thinking. How might Rosa feel?",
+       "choices": [
+        "Glad. Now she can stop thinking.",
+        "Nothing. Blurts don't matter.",
+        "Upset. She lost her time to think."
+       ],
+       "correct": [
+        2
+       ],
+       "explanation": "Rosa was still working on it. The blurt took her thinking time.",
+       "hint": "What was Rosa still doing when Ava blurted?"
+      },
+      {
+       "id": "s69-core-11",
+       "role": "practice",
+       "heading": "Blurt or not?",
+       "inShort": false,
+       "kind": "choice",
+       "question": "Kai blurts an answer. What is the most likely reason?",
+       "choices": [
+        "He wants to make Mr. Cruz mad.",
+        "He does not like the class.",
+        "He is excited and knows it."
+       ],
+       "correct": [
+        2
+       ],
+       "explanation": "Most blurts come from being excited or wanting to help. Kai is not trying to be rude.",
+       "hint": "Most blurts come from a good feeling. Which choice fits?"
+      },
+      {
+       "id": "s69-core-12",
+       "role": "practice",
+       "heading": "Blurt or not?",
+       "inShort": false,
+       "kind": "choice",
+       "question": "What are the steps of Stop – Think – Wait?",
+       "choices": [
+        "Stop, think “Is it my turn?”, then wait",
+        "Talk, then think, then stop",
+        "Wait, then shout"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "First stop. Then think, “Is it my turn?” Then wait.",
+       "hint": "The name tells you the order."
+      },
+      {
+       "id": "s69-core-13",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "What is blurting?",
+       "choices": [
+        "Talking quietly to a friend",
+        "Calling out when it is not your turn",
+        "Raising your hand"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Blurting is calling out without waiting for your turn.",
+       "hint": "Think of Omar shouting “42!”"
+      },
+      {
+       "id": "s69-core-14",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "You feel the urge to call out. What do you do first?",
+       "choices": [
+        "Shout it fast",
+        "Stop",
+        "Wait"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Stop is the first step. Then think, then wait.",
+       "hint": "What is the first word in Stop – Think – Wait?"
+      },
+      {
+       "id": "s69-core-15",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Someone blurts the answer. What can it take from classmates?",
+       "choices": [
+        "Their time to think",
+        "Their pencils",
+        "Nothing at all"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "When someone blurts, others lose their chance to think and answer.",
+       "hint": "Think about Lily and the class."
+      },
+      {
+       "id": "s69-core-16",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": false,
+       "kind": "choice",
+       "question": "Does blurting make someone a bad person?",
+       "choices": [
+        "Yes. Only bad kids blurt.",
+        "No. Everyone blurts sometimes. We can use a strategy."
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Everyone blurts sometimes. The goal is to notice it and use Stop – Think – Wait.",
+       "hint": "Do grown-ups ever blurt too?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scope-70",
+   "number": 70,
+   "title": "What is interrupting?",
+   "unit": "SCOPE Unit 12: Blurting & Interrupting",
+   "program": "SCOPE",
+   "skill": "Noticing interrupting and the speaker's view",
+   "goal": "I can tell when someone is still talking and wait.",
+   "slpNotes": "Interrupting is talking while someone else is still talking. Blurting (Lesson 1) is mostly about class turns; interrupting can happen anywhere: with friends, family, or a teacher. Teach the clues that a speaker is not done: they are mid-sentence, they say \"and then…\", their voice stays up, they take a breath and keep going. The perspective point is how the speaker feels: cut off, not listened to, or like their story does not matter. Ben means well (he relates to the story), and that is worth saying out loud. Act out the mid-sentence lines so the student can hear the \"not done\" sound.\n\nAccept reasonable interpretations supported by the clues. Faces, bodies, and tone are possible clues, not proof. Asking the person is always a valid strategy.",
+   "standards": [
+    "C.2",
+    "C.6"
+   ],
+   "status": "ready",
+   "origin": "SCOPE Perspective Lab (new unit)",
+   "contentRev": 1,
+   "media": [],
+   "video": {
+    "url": "",
+    "title": "",
+    "description": "",
+    "pauseNotes": ""
+   },
+   "sets": [
+    {
+     "id": "core",
+     "name": "Core lesson",
+     "cards": [
+      {
+       "id": "s70-core-01",
+       "role": "warmup",
+       "heading": "Warm-up",
+       "inShort": false,
+       "kind": "choice",
+       "question": "Mr. Cruz asks for hands. Jay calls out the answer. What is that called?",
+       "choices": [
+        "Blurting",
+        "Raising your hand",
+        "Whispering"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Calling out when it is not your turn is blurting.",
+       "hint": "Think back to Lesson 1."
+      },
+      {
+       "id": "s70-core-02",
+       "role": "explore",
+       "kind": "open",
+       "step": "S",
+       "heading": "See",
+       "inShort": true,
+       "image": "assets/img/scene-hall-05.webp",
+       "imageAlt": "Hallway: Omar crosses his arms, frowns, and looks away. Ben shrugs with his palms up and looks confused.",
+       "context": "Omar tells Ben a story in the hall. Ben cuts in before Omar is done. Now Omar looks away.",
+       "says": [
+        {
+         "who": "Omar",
+         "text": "So my dog got out last night, and then my mom—"
+        },
+        {
+         "who": "Ben",
+         "text": "My dog did that too! He ran all the way to the park!"
+        },
+        {
+         "who": "Omar",
+         "text": "Never mind."
+        }
+       ],
+       "question": "What is happening?",
+       "sampleAnswer": "Omar tells a story. Ben cuts in with his own story. Omar says, “Never mind.”",
+       "hint": "Who was talking first? Who started talking next?"
+      },
+      {
+       "id": "s70-core-03",
+       "role": "explore",
+       "kind": "open",
+       "step": "C",
+       "heading": "Clues",
+       "inShort": true,
+       "image": "assets/img/scene-hall-05.webp",
+       "imageAlt": "Hallway: Omar crosses his arms, frowns, and looks away. Ben shrugs with his palms up and looks confused.",
+       "context": "Omar tells Ben a story in the hall. Ben cuts in before Omar is done. Now Omar looks away.",
+       "says": [
+        {
+         "who": "Omar",
+         "text": "So my dog got out last night, and then my mom—"
+        },
+        {
+         "who": "Ben",
+         "text": "My dog did that too! He ran all the way to the park!"
+        },
+        {
+         "who": "Omar",
+         "text": "Never mind."
+        }
+       ],
+       "question": "What clues show Omar was not done?",
+       "sampleAnswer": "He stopped in the middle of a sentence. He said “and then.” Now he frowns and looks away.",
+       "hint": "Listen to the end of Omar's words. Look at his face."
+      },
+      {
+       "id": "s70-core-04",
+       "role": "explore",
+       "kind": "open",
+       "step": "O",
+       "heading": "Others know",
+       "inShort": true,
+       "image": "assets/img/scene-hall-05.webp",
+       "imageAlt": "Hallway: Omar crosses his arms, frowns, and looks away. Ben shrugs with his palms up and looks confused.",
+       "context": "Omar tells Ben a story in the hall. Ben cuts in before Omar is done. Now Omar looks away.",
+       "says": [
+        {
+         "who": "Omar",
+         "text": "So my dog got out last night, and then my mom—"
+        },
+        {
+         "who": "Ben",
+         "text": "My dog did that too! He ran all the way to the park!"
+        },
+        {
+         "who": "Omar",
+         "text": "Never mind."
+        }
+       ],
+       "question": "How might Omar feel? What does Ben not know?",
+       "sampleAnswer": "Omar may feel cut off and not listened to. Ben does not know Omar is upset.",
+       "hint": "Ben looks confused. What does he not get yet?"
+      },
+      {
+       "id": "s70-core-05",
+       "role": "explore",
+       "kind": "open",
+       "step": "P",
+       "heading": "Possible meanings",
+       "inShort": true,
+       "image": "assets/img/scene-hall-05.webp",
+       "imageAlt": "Hallway: Omar crosses his arms, frowns, and looks away. Ben shrugs with his palms up and looks confused.",
+       "context": "Omar tells Ben a story in the hall. Ben cuts in before Omar is done. Now Omar looks away.",
+       "says": [
+        {
+         "who": "Omar",
+         "text": "So my dog got out last night, and then my mom—"
+        },
+        {
+         "who": "Ben",
+         "text": "My dog did that too! He ran all the way to the park!"
+        },
+        {
+         "who": "Omar",
+         "text": "Never mind."
+        }
+       ],
+       "question": "Why might Ben cut in? Give 2 ideas.",
+       "sampleIdeas": [
+        "He was excited. His dog did the same thing.",
+        "He wanted to show he gets it.",
+        "He did not notice Omar was mid-sentence."
+       ],
+       "bestIdea": 0,
+       "hint": "Ben is not trying to be mean. What good reason could he have?"
+      },
+      {
+       "id": "s70-core-06",
+       "role": "explore",
+       "kind": "open",
+       "step": "E",
+       "heading": "Engage",
+       "inShort": true,
+       "image": "assets/img/scene-hall-05.webp",
+       "imageAlt": "Hallway: Omar crosses his arms, frowns, and looks away. Ben shrugs with his palms up and looks confused.",
+       "context": "Omar tells Ben a story in the hall. Ben cuts in before Omar is done. Now Omar looks away.",
+       "says": [
+        {
+         "who": "Omar",
+         "text": "So my dog got out last night, and then my mom—"
+        },
+        {
+         "who": "Ben",
+         "text": "My dog did that too! He ran all the way to the park!"
+        },
+        {
+         "who": "Omar",
+         "text": "Never mind."
+        }
+       ],
+       "question": "What can Ben say now?",
+       "sampleAnswer": "“Sorry, I cut you off. What happened with your dog?”",
+       "hint": "How can Ben give the story back to Omar?"
+      },
+      {
+       "id": "s70-core-07",
+       "role": "discussion",
+       "kind": "open",
+       "heading": "Talk it through",
+       "inShort": true,
+       "question": "How does it feel when someone cuts into your story?",
+       "prompts": [
+        "What clues tell you a person is still talking?"
+       ],
+       "starters": [
+        "When someone cuts me off, I feel…",
+        "I can tell someone is not done when…",
+        "Ben could have…",
+        "It is hard to wait when…"
+       ]
+      },
+      {
+       "id": "s70-core-08",
+       "role": "practice",
+       "heading": "Still talking?",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Listen to Ava. Is she done talking?",
+       "line": "So we got to the game, and then...",
+       "needsModeling": true,
+       "modeling": {
+        "say": "Not done",
+        "how": "Keep your voice up at the end. Take a breath like more is coming."
+       },
+       "choices": [
+        "Yes. Now I can talk.",
+        "No. More is coming."
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "She said “and then…” and her voice stayed up. She has more to say.",
+       "hint": "What do the words “and then” tell you?"
+      },
+      {
+       "id": "s70-core-09",
+       "role": "practice",
+       "heading": "Still talking?",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Lily stops. She looks at you. Is it your turn?",
+       "line": "...and that's how I won. What about you?",
+       "needsModeling": true,
+       "modeling": {
+        "say": "Done",
+        "how": "Voice goes down at the end. Look at the student. Wait."
+       },
+       "choices": [
+        "Yes. She asked me a question.",
+        "No. She is still talking."
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "She stopped, looked at you, and asked a question. That means your turn.",
+       "hint": "What did Lily ask at the end?"
+      },
+      {
+       "id": "s70-core-10",
+       "role": "practice",
+       "heading": "Still talking?",
+       "inShort": true,
+       "kind": "sort",
+       "question": "Still talking or done? Tap a card, then tap a box.",
+       "sort": {
+        "bins": [
+         "Still talking",
+         "Done talking"
+        ],
+        "items": [
+         {
+          "text": "Says “and then…”",
+          "bin": 0
+         },
+         {
+          "text": "Stops and looks at you",
+          "bin": 1
+         },
+         {
+          "text": "Is in the middle of a sentence",
+          "bin": 0
+         },
+         {
+          "text": "Asks, “What do you think?”",
+          "bin": 1
+         },
+         {
+          "text": "Takes a quick breath and keeps going",
+          "bin": 0
+         },
+         {
+          "text": "Says, “So yeah, that's it.”",
+          "bin": 1
+         }
+        ]
+       },
+       "explanation": "Words like “and then” mean more is coming. A pause, a look, or a question means they are done.",
+       "hint": "Does more seem to be coming?"
+      },
+      {
+       "id": "s70-core-11",
+       "role": "practice",
+       "heading": "Still talking?",
+       "inShort": false,
+       "kind": "choice",
+       "question": "Mom is on the phone. Kai keeps saying, “Mom! Mom! Mom!” How might Mom feel?",
+       "context": "Kai wants a snack. It is not urgent.",
+       "choices": [
+        "Happy he is talking to her",
+        "Frustrated. She can't hear her call."
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Mom is trying to hear her call. Kai's snack can wait.",
+       "hint": "Can Mom hear her phone call?"
+      },
+      {
+       "id": "s70-core-12",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "What is interrupting?",
+       "choices": [
+        "Talking while someone else is still talking",
+        "Listening until someone is done",
+        "Asking a question after a talk"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Interrupting means talking while someone is still talking.",
+       "hint": "Think of Ben and Omar in the hall."
+      },
+      {
+       "id": "s70-core-13",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Zoe gets cut off. How might she feel? Pick all that fit.",
+       "selectAll": true,
+       "choices": [
+        "Not listened to",
+        "Proud",
+        "Annoyed"
+       ],
+       "correct": [
+        0,
+        2
+       ],
+       "explanation": "Getting cut off can feel like no one is listening. It can be annoying too.",
+       "hint": "Think of how Omar looked when Ben cut in."
+      },
+      {
+       "id": "s70-core-14",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Which clue shows a person is NOT done talking?",
+       "choices": [
+        "They ask you a question.",
+        "They stop and look at you.",
+        "They say “and then…”"
+       ],
+       "correct": [
+        2
+       ],
+       "explanation": "“And then…” means more is coming.",
+       "hint": "Which one sounds like more is coming?"
+      },
+      {
+       "id": "s70-core-15",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": false,
+       "kind": "choice",
+       "question": "Why do people often interrupt?",
+       "choices": [
+        "They want to be mean.",
+        "They are excited or want to share."
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Most interrupting comes from being excited. Still, the speaker can feel cut off.",
+       "hint": "Why did Ben cut in on Omar?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scope-71",
+   "number": 71,
+   "title": "Hold the thought",
+   "unit": "SCOPE Unit 12: Blurting & Interrupting",
+   "program": "SCOPE",
+   "skill": "Managing the urge to blurt",
+   "goal": "I can hold my thought or save it until my turn.",
+   "slpNotes": "This lesson gives the student two tools for the urge to talk: Hold the thought (squeeze a fist or put a hand on your chest, count to 3 in your head, take a slow breath) and Save it (jot a word on a sticky note or whiteboard, or tell yourself one key word to remember). Practice the body moves together; have the student actually squeeze and count. Help them notice which tool fits: short waits suit Hold the thought; long waits, or worry about forgetting, suit Save it. Connect back to Stop – Think – Wait from Lesson 1: these tools are what you do during the Wait.\n\nAccept reasonable interpretations supported by the clues. Faces, bodies, and tone are possible clues, not proof. Asking the person is always a valid strategy.",
+   "standards": [
+    "C.2",
+    "C.7"
+   ],
+   "status": "ready",
+   "origin": "SCOPE Perspective Lab (new unit)",
+   "contentRev": 1,
+   "media": [],
+   "video": {
+    "url": "",
+    "title": "",
+    "description": "",
+    "pauseNotes": ""
+   },
+   "sets": [
+    {
+     "id": "core",
+     "name": "Core lesson",
+     "cards": [
+      {
+       "id": "s71-core-01",
+       "role": "warmup",
+       "heading": "Warm-up",
+       "inShort": false,
+       "kind": "choice",
+       "question": "Lily says, “So then I...” and keeps going. Is she done talking?",
+       "choices": [
+        "No. She is still talking.",
+        "Yes. It's my turn now."
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "“So then I…” means more is coming. Lily is not done.",
+       "hint": "Think back to Lesson 2. What do “so then” words mean?"
+      },
+      {
+       "id": "s71-core-02",
+       "role": "explore",
+       "kind": "open",
+       "step": "S",
+       "heading": "See",
+       "inShort": true,
+       "image": "assets/img/scene-class-04.webp",
+       "imageAlt": "Classroom: Ben stands alone with his hand on his chin, thinking.",
+       "context": "Mr. Cruz is explaining the steps for a project. Ben thinks of a great idea. He wants to say it right now.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "Step two is to pick your topic. Then step three is..."
+        },
+        {
+         "who": "Ben",
+         "kind": "think",
+         "text": "I have to say my idea before I forget it!"
+        }
+       ],
+       "question": "What is happening?",
+       "sampleAnswer": "Mr. Cruz is explaining steps. Ben has an idea and wants to say it now.",
+       "hint": "Who is talking? What does Ben want to do?"
+      },
+      {
+       "id": "s71-core-03",
+       "role": "explore",
+       "kind": "open",
+       "step": "C",
+       "heading": "Clues",
+       "inShort": true,
+       "image": "assets/img/scene-class-04.webp",
+       "imageAlt": "Classroom: Ben stands alone with his hand on his chin, thinking.",
+       "context": "Mr. Cruz is explaining the steps for a project. Ben thinks of a great idea. He wants to say it right now.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "Step two is to pick your topic. Then step three is..."
+        },
+        {
+         "who": "Ben",
+         "kind": "think",
+         "text": "I have to say my idea before I forget it!"
+        }
+       ],
+       "question": "What clues show it is not Ben's turn yet?",
+       "sampleAnswer": "Mr. Cruz is still explaining. He is in the middle of the steps.",
+       "hint": "Is Mr. Cruz done with the steps?"
+      },
+      {
+       "id": "s71-core-04",
+       "role": "explore",
+       "kind": "open",
+       "step": "O",
+       "heading": "Others know",
+       "inShort": true,
+       "image": "assets/img/scene-class-04.webp",
+       "imageAlt": "Classroom: Ben stands alone with his hand on his chin, thinking.",
+       "context": "Mr. Cruz is explaining the steps for a project. Ben thinks of a great idea. He wants to say it right now.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "Step two is to pick your topic. Then step three is..."
+        },
+        {
+         "who": "Ben",
+         "kind": "think",
+         "text": "I have to say my idea before I forget it!"
+        }
+       ],
+       "question": "What would Mr. Cruz and the class think if Ben said it now?",
+       "sampleAnswer": "Mr. Cruz would lose his place. The class might miss step three.",
+       "hint": "What would happen to step three?"
+      },
+      {
+       "id": "s71-core-05",
+       "role": "explore",
+       "kind": "open",
+       "step": "P",
+       "heading": "Possible meanings",
+       "inShort": true,
+       "image": "assets/img/scene-class-04.webp",
+       "imageAlt": "Classroom: Ben stands alone with his hand on his chin, thinking.",
+       "context": "Mr. Cruz is explaining the steps for a project. Ben thinks of a great idea. He wants to say it right now.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "Step two is to pick your topic. Then step three is..."
+        },
+        {
+         "who": "Ben",
+         "kind": "think",
+         "text": "I have to say my idea before I forget it!"
+        }
+       ],
+       "question": "Why does Ben want to say it now? Give 2 ideas.",
+       "sampleIdeas": [
+        "He is worried he will forget.",
+        "He is excited about his idea.",
+        "He thinks it will help the class."
+       ],
+       "bestIdea": 0,
+       "hint": "Listen to Ben's thought bubble."
+      },
+      {
+       "id": "s71-core-06",
+       "role": "explore",
+       "kind": "open",
+       "step": "E",
+       "heading": "Engage",
+       "inShort": true,
+       "image": "assets/img/scene-class-04.webp",
+       "imageAlt": "Classroom: Ben stands alone with his hand on his chin, thinking.",
+       "context": "Mr. Cruz is explaining the steps for a project. Ben thinks of a great idea. He wants to say it right now.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "Step two is to pick your topic. Then step three is..."
+        },
+        {
+         "who": "Ben",
+         "kind": "think",
+         "text": "I have to say my idea before I forget it!"
+        }
+       ],
+       "question": "What can Ben do so he does not forget?",
+       "sampleAnswer": "Save it: write one key word on a sticky note. Then share it when it's his turn.",
+       "hint": "How could Ben keep the idea for later?"
+      },
+      {
+       "id": "s71-core-07",
+       "role": "discussion",
+       "kind": "open",
+       "heading": "Talk it through",
+       "inShort": true,
+       "question": "Try Hold the thought now. Squeeze your fist and count to 3 in your head.",
+       "prompts": [
+        "When would Save it work better for you?"
+       ],
+       "starters": [
+        "Squeezing my fist feels…",
+        "I could write the word…",
+        "Save it is better when…",
+        "Hold the thought is better when…"
+       ]
+      },
+      {
+       "id": "s71-core-08",
+       "role": "practice",
+       "heading": "Which tool fits?",
+       "inShort": true,
+       "kind": "sort",
+       "question": "Hold the thought or Save it? Tap a card, then tap a box.",
+       "sort": {
+        "bins": [
+         "Hold the thought",
+         "Save it"
+        ],
+        "items": [
+         {
+          "text": "Squeeze your fist",
+          "bin": 0
+         },
+         {
+          "text": "Write a word on a sticky note",
+          "bin": 1
+         },
+         {
+          "text": "Count to 3 in your head",
+          "bin": 0
+         },
+         {
+          "text": "Say a key word to yourself to remember",
+          "bin": 1
+         },
+         {
+          "text": "Take a slow breath",
+          "bin": 0
+         },
+         {
+          "text": "Jot it on your whiteboard",
+          "bin": 1
+         }
+        ]
+       },
+       "explanation": "Hold the thought uses your body and breath. Save it keeps the idea for later.",
+       "hint": "Does it calm your body, or keep the idea for later?"
+      },
+      {
+       "id": "s71-core-09",
+       "role": "practice",
+       "heading": "Which tool fits?",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Zoe is almost done with a short story. Kai wants to add something. Which tool fits?",
+       "choices": [
+        "Say it now",
+        "Hold the thought: squeeze, count to 3",
+        "Leave the table"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "The story is almost done. Kai only has to wait a few seconds.",
+       "hint": "Is it a long wait or a short wait?"
+      },
+      {
+       "id": "s71-core-10",
+       "role": "practice",
+       "heading": "Which tool fits?",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Mr. Cruz will teach for 10 more minutes. Rosa has a long idea. Which tool fits best?",
+       "choices": [
+        "Give up on the idea",
+        "Shout it so she won't forget",
+        "Save it: write a key word"
+       ],
+       "correct": [
+        2
+       ],
+       "explanation": "It is a long wait. Writing a key word keeps the idea safe.",
+       "hint": "Ten minutes is a long time. How can she keep the idea?"
+      },
+      {
+       "id": "s71-core-11",
+       "role": "practice",
+       "heading": "Which tool fits?",
+       "inShort": false,
+       "kind": "choice",
+       "question": "Jay is in the car. Mom is on a call. Jay remembers he needs a ride Friday. He has no paper. What can he do?",
+       "choices": [
+        "Say a key word to himself, like “Friday”",
+        "Tell her right now, in the middle of the call"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "A key word is a way to Save it without paper. He can ask after the call.",
+       "hint": "How can Jay remember without paper?"
+      },
+      {
+       "id": "s71-core-12",
+       "role": "practice",
+       "heading": "Which tool fits?",
+       "inShort": false,
+       "kind": "choice",
+       "question": "Why does holding your thought help the speaker?",
+       "choices": [
+        "They get to finish.",
+        "They stop talking.",
+        "They forget what they said."
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "When you hold your thought, the speaker gets to finish. They feel listened to.",
+       "hint": "Think about how Omar felt when he got cut off."
+      },
+      {
+       "id": "s71-core-13",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Which one is Hold the thought?",
+       "choices": [
+        "Write a note",
+        "Squeeze your fist and count to 3",
+        "Raise your voice"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Hold the thought uses a fist squeeze, a count to 3, or a slow breath.",
+       "hint": "It uses your hand and your counting."
+      },
+      {
+       "id": "s71-core-14",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "What does Save it mean?",
+       "choices": [
+        "Keep the idea for later with a note or key word",
+        "Never say the idea",
+        "Say the idea fast"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Save it means you keep your idea safe so you can share it later.",
+       "hint": "What did Ben do with the sticky note?"
+      },
+      {
+       "id": "s71-core-15",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "You have no paper. Your friend is talking. What can you do? Pick all that fit.",
+       "selectAll": true,
+       "choices": [
+        "Squeeze your fist and wait",
+        "Say a key word to yourself",
+        "Talk over your friend"
+       ],
+       "correct": [
+        0,
+        1
+       ],
+       "explanation": "Both tools work without paper. You can hold it or save it with a key word.",
+       "hint": "Which tools do not need paper?"
+      },
+      {
+       "id": "s71-core-16",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": false,
+       "kind": "choice",
+       "question": "You held your thought. The speaker is done. Now what?",
+       "choices": [
+        "Share your idea",
+        "Forget it"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Now it is your turn. Share your idea.",
+       "hint": "Holding a thought means saving it for your turn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scope-72",
+   "number": 72,
+   "title": "Raise and wait",
+   "unit": "SCOPE Unit 12: Blurting & Interrupting",
+   "program": "SCOPE",
+   "skill": "Taking turns to talk in class",
+   "goal": "I can raise my hand and wait to be called on.",
+   "slpNotes": "This lesson is about class turn-taking with Raise and wait: raise your hand and wait to be called on. Stress that hand up does not mean talk now. Teach what to do if you are not called on: keep your hand up a bit, Save it (Lesson 3), or tell the teacher after class. Also cover quiet work time and tests, when even a quick \"Done!\" or \"That's easy!\" can pull classmates off task. Take the teacher's view too: he may not see the hand yet, or may want to finish a step first.\n\nAccept reasonable interpretations supported by the clues. Faces, bodies, and tone are possible clues, not proof. Asking the person is always a valid strategy.",
+   "standards": [
+    "C.2",
+    "C.6"
+   ],
+   "status": "ready",
+   "origin": "SCOPE Perspective Lab (new unit)",
+   "contentRev": 1,
+   "media": [],
+   "video": {
+    "url": "",
+    "title": "",
+    "description": "",
+    "pauseNotes": ""
+   },
+   "sets": [
+    {
+     "id": "core",
+     "name": "Core lesson",
+     "cards": [
+      {
+       "id": "s72-core-01",
+       "role": "warmup",
+       "heading": "Warm-up",
+       "inShort": false,
+       "kind": "choice",
+       "question": "Ben will have to wait a long time. He has a big idea. Which tool fits?",
+       "choices": [
+        "Shout it now",
+        "Save it: write a key word"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "A long wait means Save it. A key word keeps the idea safe.",
+       "hint": "Think back to Lesson 3. Long wait or short wait?"
+      },
+      {
+       "id": "s72-core-02",
+       "role": "explore",
+       "kind": "open",
+       "step": "S",
+       "heading": "See",
+       "inShort": true,
+       "image": "assets/img/scene-class-10.webp",
+       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits at a desk, chin on her hand, looking confused.",
+       "context": "Mr. Cruz is teaching a math problem. Rosa is lost. She raises her hand. Mr. Cruz keeps going.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "First, we take away 7 from both sides..."
+        },
+        {
+         "who": "Rosa",
+         "kind": "think",
+         "text": "I don't get it. Should I just say it?"
+        }
+       ],
+       "question": "What is happening?",
+       "sampleAnswer": "Mr. Cruz is teaching math. Rosa is confused. She raises her hand, but he keeps going.",
+       "hint": "What is Mr. Cruz doing? How does Rosa look?"
+      },
+      {
+       "id": "s72-core-03",
+       "role": "explore",
+       "kind": "open",
+       "step": "C",
+       "heading": "Clues",
+       "inShort": true,
+       "image": "assets/img/scene-class-10.webp",
+       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits at a desk, chin on her hand, looking confused.",
+       "context": "Mr. Cruz is teaching a math problem. Rosa is lost. She raises her hand. Mr. Cruz keeps going.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "First, we take away 7 from both sides..."
+        },
+        {
+         "who": "Rosa",
+         "kind": "think",
+         "text": "I don't get it. Should I just say it?"
+        }
+       ],
+       "question": "What clues show Rosa is confused? What clues show he is mid-lesson?",
+       "sampleAnswer": "Rosa has her chin on her hand and a question mark. Mr. Cruz is pointing at the board and explaining.",
+       "hint": "Look at Rosa's face. Look at where Mr. Cruz points."
+      },
+      {
+       "id": "s72-core-04",
+       "role": "explore",
+       "kind": "open",
+       "step": "O",
+       "heading": "Others know",
+       "inShort": true,
+       "image": "assets/img/scene-class-10.webp",
+       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits at a desk, chin on her hand, looking confused.",
+       "context": "Mr. Cruz is teaching a math problem. Rosa is lost. She raises her hand. Mr. Cruz keeps going.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "First, we take away 7 from both sides..."
+        },
+        {
+         "who": "Rosa",
+         "kind": "think",
+         "text": "I don't get it. Should I just say it?"
+        }
+       ],
+       "question": "What does Mr. Cruz know? What does he not know?",
+       "sampleAnswer": "He knows the math steps. He may not know Rosa is lost or that her hand is up.",
+       "hint": "Mr. Cruz is facing the board. Can he see Rosa?"
+      },
+      {
+       "id": "s72-core-05",
+       "role": "explore",
+       "kind": "open",
+       "step": "P",
+       "heading": "Possible meanings",
+       "inShort": true,
+       "image": "assets/img/scene-class-10.webp",
+       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits at a desk, chin on her hand, looking confused.",
+       "context": "Mr. Cruz is teaching a math problem. Rosa is lost. She raises her hand. Mr. Cruz keeps going.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "First, we take away 7 from both sides..."
+        },
+        {
+         "who": "Rosa",
+         "kind": "think",
+         "text": "I don't get it. Should I just say it?"
+        }
+       ],
+       "question": "Why hasn't Mr. Cruz called on Rosa? Give 2 ideas.",
+       "sampleIdeas": [
+        "He has not seen her hand yet.",
+        "He wants to finish this step first.",
+        "His next step might answer her question."
+       ],
+       "bestIdea": 0,
+       "hint": "Think about where he is looking and what he is doing."
+      },
+      {
+       "id": "s72-core-06",
+       "role": "explore",
+       "kind": "open",
+       "step": "E",
+       "heading": "Engage",
+       "inShort": true,
+       "image": "assets/img/scene-class-10.webp",
+       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits at a desk, chin on her hand, looking confused.",
+       "context": "Mr. Cruz is teaching a math problem. Rosa is lost. She raises her hand. Mr. Cruz keeps going.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "First, we take away 7 from both sides..."
+        },
+        {
+         "who": "Rosa",
+         "kind": "think",
+         "text": "I don't get it. Should I just say it?"
+        }
+       ],
+       "question": "What can Rosa do instead of calling out?",
+       "sampleAnswer": "Raise and wait. Keep her hand up. If he does not call on her, Save it and ask after class.",
+       "hint": "Use the name of today's strategy."
+      },
+      {
+       "id": "s72-core-07",
+       "role": "discussion",
+       "kind": "open",
+       "heading": "Talk it through",
+       "inShort": true,
+       "question": "What can you do if the teacher does not call on you?",
+       "prompts": [
+        "How might the class feel if everyone called out at once?"
+       ],
+       "starters": [
+        "If I'm not called on, I can…",
+        "I can save my question by…",
+        "If everyone called out…",
+        "The teacher might not have…"
+       ]
+      },
+      {
+       "id": "s72-core-08",
+       "role": "practice",
+       "heading": "Raise and wait",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Listen. What did Jay forget?",
+       "line": "I think it's 15!",
+       "needsModeling": true,
+       "modeling": {
+        "say": "Hand up and talk",
+        "how": "Shoot your hand up and say the answer at the same time."
+       },
+       "choices": [
+        "To wait to be called on",
+        "To raise his hand",
+        "To say it louder"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Jay raised his hand, but he did not wait. Hand up does not mean talk now.",
+       "hint": "He did the raise part. What part did he skip?",
+       "context": "Mr. Cruz asks the class a question."
+      },
+      {
+       "id": "s72-core-09",
+       "role": "practice",
+       "heading": "Raise and wait",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Ava raises her hand. Mr. Cruz calls on Omar. What can Ava do? Pick all that fit.",
+       "selectAll": true,
+       "choices": [
+        "Call out her answer anyway",
+        "Save it and share later",
+        "Wait for the next question"
+       ],
+       "correct": [
+        1,
+        2
+       ],
+       "explanation": "Not getting called on is okay. Ava can save it or wait for another turn.",
+       "hint": "Which choices let Omar have his turn?"
+      },
+      {
+       "id": "s72-core-10",
+       "role": "practice",
+       "heading": "Raise and wait",
+       "inShort": true,
+       "kind": "sort",
+       "question": "Raise and wait, or save it for later? Tap a card, then tap a box.",
+       "sort": {
+        "bins": [
+         "Raise and wait",
+         "Save it for later"
+        ],
+        "items": [
+         {
+          "text": "You don't get the directions.",
+          "bin": 0
+         },
+         {
+          "text": "You want to tell about your weekend during math.",
+          "bin": 1
+         },
+         {
+          "text": "You know the answer to the teacher's question.",
+          "bin": 0
+         },
+         {
+          "text": "You just thought of a funny video.",
+          "bin": 1
+         },
+         {
+          "text": "Your question is about the lesson.",
+          "bin": 0
+         },
+         {
+          "text": "You want to ask what's for lunch.",
+          "bin": 1
+         }
+        ]
+       },
+       "explanation": "Things about the lesson: raise and wait. Things not about the lesson: save for later.",
+       "hint": "Is it about the lesson right now?"
+      },
+      {
+       "id": "s72-core-11",
+       "role": "practice",
+       "heading": "Raise and wait",
+       "inShort": false,
+       "kind": "choice",
+       "question": "It is a quiet test. Kai finishes and says, “Done! That was easy!” How might the class feel?",
+       "line": "Done! That was easy!",
+       "needsModeling": true,
+       "modeling": {
+        "say": "Loud and proud",
+        "how": "Slap the desk lightly. Say it loud, like you're happy."
+       },
+       "choices": [
+        "Glad he told them",
+        "Distracted or worried because they're not done"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Others were still working. His words broke their focus. Some might worry they are slow.",
+       "hint": "Were the other kids done yet?"
+      },
+      {
+       "id": "s72-core-12",
+       "role": "practice",
+       "heading": "Raise and wait",
+       "inShort": false,
+       "kind": "choice",
+       "question": "Coach Kim is explaining a new game. Lily has a question. What should she do?",
+       "choices": [
+        "Raise her hand and wait",
+        "Yell the question across the gym",
+        "Ask a friend while Coach talks"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Raise and wait works in the gym too. Coach Kim will call on her.",
+       "hint": "Use today's strategy. Does it only work in class?"
+      },
+      {
+       "id": "s72-core-13",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "What does Raise and wait mean?",
+       "choices": [
+        "Raise your hand and talk",
+        "Raise your hand and wait to be called on",
+        "Wait, then shout"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Hand up does not mean talk now. Wait until you hear your name.",
+       "hint": "What comes after you raise your hand?"
+      },
+      {
+       "id": "s72-core-14",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Your hand is up. The teacher calls on someone else. What can you do?",
+       "choices": [
+        "Save it for later",
+        "Groan loudly",
+        "Say your answer anyway"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "You can save it and share later, or tell the teacher after class.",
+       "hint": "Which choice lets the other kid have a turn?"
+      },
+      {
+       "id": "s72-core-15",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": true,
+       "kind": "choice",
+       "question": "Why is it important not to blurt during a test?",
+       "choices": [
+        "Others need quiet to think.",
+        "Tests are not important."
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Everyone needs quiet to focus on a test.",
+       "hint": "What do people need to do their best on a test?"
+      },
+      {
+       "id": "s72-core-16",
+       "role": "check",
+       "heading": "Quick check",
+       "inShort": false,
+       "kind": "choice",
+       "question": "Why might a teacher not call on you right away?",
+       "choices": [
+        "He forgot you are in class.",
+        "He did not see your hand yet.",
+        "He wants to finish a step first."
+       ],
+       "correct": [
+        1,
+        2
+       ],
+       "explanation": "He may not see you yet, or he may be finishing a step. Keep waiting.",
+       "hint": "Think of Mr. Cruz at the board."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scope-73",
+   "number": 73,
+   "title": "Look for the pause",
+   "unit": "SCOPE Unit 12: Blurting & Interrupting",
+   "program": "SCOPE",
+   "skill": "Waiting for a pause to join in",
+   "goal": "I can wait for a pause and use polite words to join in.",
+   "slpNotes": "This lesson moves from class turn-taking to conversations with peers. Model the difference between a mid-sentence voice (pitch stays up, trailing \"and…\") and a finished voice (pitch drops, speaker stops and looks around). Practice the join-in words aloud several times so they become automatic. In group work, talk about how two people starting at once is normal; one person can say \"You go first.\"\n\nAccept reasonable interpretations supported by the clues. Faces, bodies, and tone are possible clues, not proof. Asking the person is always a valid strategy.",
+   "standards": [
+    "C.2",
+    "C.6"
+   ],
+   "status": "ready",
+   "origin": "SCOPE Perspective Lab (new unit)",
+   "contentRev": 1,
+   "media": [],
+   "video": {
+    "url": "",
+    "title": "",
+    "description": "",
+    "pauseNotes": ""
+   },
+   "sets": [
+    {
+     "id": "core",
+     "name": "Core lesson",
+     "cards": [
+      {
+       "role": "warmup",
+       "kind": "choice",
+       "heading": "Warm-up",
+       "question": "In class, you have an idea. Mr. Cruz is teaching. What do you do?",
+       "choices": [
+        "Say it right away",
+        "Raise your hand and wait",
+        "Walk up to his desk"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Hand up means wait. Talk when he calls on you.",
+       "hint": "Think about Raise and wait.",
+       "inShort": false,
+       "id": "s73-core-01"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "S",
+       "heading": "See",
+       "inShort": true,
+       "image": "assets/img/scene-cafe-09.webp",
+       "imageAlt": "Lunch table: Omar sits with arms crossed. Jay smiles and eats pizza.",
+       "context": "Lunch time. Jay tells Omar about his basketball game. Omar has big news too. He wants to tell it now.",
+       "says": [
+        {
+         "who": "Jay",
+         "text": "So then I got the ball, and I ran down the court, and…"
+        },
+        {
+         "who": "Omar",
+         "kind": "think",
+         "text": "I have to tell him about my new puppy!"
+        }
+       ],
+       "question": "What is happening?",
+       "sampleAnswer": "Jay is telling a story. Omar wants to share his news.",
+       "hint": "Who is talking? What does Omar want?",
+       "id": "s73-core-02"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "C",
+       "heading": "Clues",
+       "inShort": true,
+       "image": "assets/img/scene-cafe-09.webp",
+       "imageAlt": "Lunch table: Omar sits with arms crossed. Jay smiles and eats pizza.",
+       "context": "Lunch time. Jay tells Omar about his basketball game. Omar has big news too. He wants to tell it now.",
+       "says": [
+        {
+         "who": "Jay",
+         "text": "So then I got the ball, and I ran down the court, and…"
+        },
+        {
+         "who": "Omar",
+         "kind": "think",
+         "text": "I have to tell him about my new puppy!"
+        }
+       ],
+       "question": "What clues tell Omar that Jay is not done?",
+       "sampleAnswer": "Jay ends with “and…”. He is in the middle of his story.",
+       "hint": "Listen to how Jay's sentence ends.",
+       "line": "So then I got the ball, and I ran down the court, and…",
+       "needsModeling": true,
+       "modeling": {
+        "say": "Still going",
+        "how": "Talk fast and excited. Keep your voice up at the end. Don't stop."
+       },
+       "id": "s73-core-03"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "O",
+       "heading": "Others know",
+       "inShort": true,
+       "image": "assets/img/scene-cafe-09.webp",
+       "imageAlt": "Lunch table: Omar sits with arms crossed. Jay smiles and eats pizza.",
+       "context": "Lunch time. Jay tells Omar about his basketball game. Omar has big news too. He wants to tell it now.",
+       "says": [
+        {
+         "who": "Jay",
+         "text": "So then I got the ball, and I ran down the court, and…"
+        },
+        {
+         "who": "Omar",
+         "kind": "think",
+         "text": "I have to tell him about my new puppy!"
+        }
+       ],
+       "question": "If Omar cuts in now, how might Jay feel?",
+       "sampleAnswer": "Cut off. Like Omar is not listening to his story.",
+       "hint": "Think about Jay's story. He is not done yet.",
+       "id": "s73-core-04"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "P",
+       "heading": "Possible meanings",
+       "inShort": false,
+       "image": "assets/img/scene-cafe-09.webp",
+       "imageAlt": "Lunch table: Omar sits with arms crossed. Jay smiles and eats pizza.",
+       "context": "Lunch time. Jay tells Omar about his basketball game. Omar has big news too. He wants to tell it now.",
+       "says": [
+        {
+         "who": "Jay",
+         "text": "So then I got the ball, and I ran down the court, and…"
+        },
+        {
+         "who": "Omar",
+         "kind": "think",
+         "text": "I have to tell him about my new puppy!"
+        }
+       ],
+       "question": "Why might Omar want to cut in? Give 2 ideas.",
+       "sampleIdeas": [
+        "He is so excited about his puppy.",
+        "He is afraid he will forget.",
+        "He thinks Jay's story is long."
+       ],
+       "hint": "Think about how Omar feels about his news.",
+       "id": "s73-core-05"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "E",
+       "heading": "Engage",
+       "inShort": true,
+       "image": "assets/img/scene-cafe-09.webp",
+       "imageAlt": "Lunch table: Omar sits with arms crossed. Jay smiles and eats pizza.",
+       "context": "Lunch time. Jay tells Omar about his basketball game. Omar has big news too. He wants to tell it now.",
+       "says": [
+        {
+         "who": "Jay",
+         "text": "So then I got the ball, and I ran down the court, and…"
+        },
+        {
+         "who": "Omar",
+         "kind": "think",
+         "text": "I have to tell him about my new puppy!"
+        }
+       ],
+       "question": "What can Omar do instead?",
+       "sampleAnswer": "Wait for Jay to stop and look at him. Then say, “Cool! Can I tell you something?”",
+       "hint": "When can Omar talk? What words can he use?",
+       "id": "s73-core-06"
+      },
+      {
+       "role": "discussion",
+       "kind": "open",
+       "heading": "Talk it through",
+       "question": "How can you tell a friend is done talking?",
+       "prompts": [
+        "What words can you use to join in?"
+       ],
+       "starters": [
+        "They stop and…",
+        "Their voice…",
+        "I can say, “Can I…",
+        "I can wait until…"
+       ],
+       "inShort": true,
+       "id": "s73-core-07"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Is it a pause?",
+       "question": "Listen to Ava. Is she done talking?",
+       "choices": [
+        "Yes. Jump in now.",
+        "No. She is still going."
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Her voice stays up. She is not done.",
+       "hint": "Listen to the end of her sentence.",
+       "inShort": true,
+       "line": "And then my mom said we could go, so…",
+       "needsModeling": true,
+       "modeling": {
+        "say": "Still going",
+        "how": "Fast. Voice stays up at the end. Keep going like you have more."
+       },
+       "id": "s73-core-08"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Is it a pause?",
+       "question": "Listen to Kai. Is he done talking?",
+       "choices": [
+        "No. He is still going.",
+        "Yes. He stopped and looked at you."
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "His voice went down. He stopped and looked around. That is a pause.",
+       "hint": "Did his voice go up or down at the end?",
+       "inShort": true,
+       "line": "That was the best movie ever.",
+       "needsModeling": true,
+       "modeling": {
+        "say": "Done",
+        "how": "Voice goes down at the end. Stop. Look at the student and smile."
+       },
+       "id": "s73-core-09"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Is it a pause?",
+       "question": "Zoe and Rosa talk about art club. Ben wants to add something. Which words are polite?",
+       "choices": [
+        "“No, listen to me!”",
+        "“Can I add something?”",
+        "“Excuse me. When you're done, can I say something?”"
+       ],
+       "correct": [
+        1,
+        2
+       ],
+       "explanation": "Both ask nicely. They let Zoe and Rosa finish.",
+       "hint": "Which words ask instead of push?",
+       "inShort": true,
+       "id": "s73-core-10"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Is it a pause?",
+       "question": "Four kids plan a poster. Lily and Kai start to talk at the same time. What can they do?",
+       "choices": [
+        "Both talk louder",
+        "One says, “You go first.”",
+        "Stop talking to the group"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "One person waits. Then everyone gets a turn.",
+       "hint": "How can both of them get a turn?",
+       "inShort": false,
+       "id": "s73-core-11"
+      },
+      {
+       "role": "practice",
+       "kind": "sort",
+       "heading": "Is it a pause?",
+       "question": "Good way to join, or talking over? Tap a card, then tap a box.",
+       "sort": {
+        "bins": [
+         "Good way to join",
+         "Talking over"
+        ],
+        "items": [
+         {
+          "text": "Wait until she stops and looks around",
+          "bin": 0
+         },
+         {
+          "text": "Start talking while he is mid-sentence",
+          "bin": 1
+         },
+         {
+          "text": "Say “Excuse me” at a pause",
+          "bin": 0
+         },
+         {
+          "text": "Get louder so they hear you",
+          "bin": 1
+         },
+         {
+          "text": "Ask, “Can I add something?”",
+          "bin": 0
+         }
+        ]
+       },
+       "explanation": "Good joining waits for the pause and asks nicely.",
+       "hint": "Does it wait for a pause, or cut in?",
+       "inShort": false,
+       "id": "s73-core-12"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "What is a pause?",
+       "choices": [
+        "The speaker is in the middle of a sentence",
+        "The speaker stops and looks around"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "A stop and a look around can mean, “Your turn.”",
+       "hint": "What does a speaker do when they are done?",
+       "inShort": true,
+       "id": "s73-core-13"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "Rosa is talking. You want to join. What can you say at the pause?",
+       "choices": [
+        "“Can I add something?”",
+        "“Hey! Me next!”"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Asking is polite. It lets Rosa finish.",
+       "hint": "Which one asks nicely?",
+       "inShort": true,
+       "id": "s73-core-14"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "In a group, Jay talks over everyone. How might the group feel?",
+       "choices": [
+        "Happy he is loud",
+        "Not heard"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "When one person talks over everyone, others may feel not heard.",
+       "hint": "Think about the kids who don't get a turn.",
+       "inShort": true,
+       "id": "s73-core-15"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "Why look for the pause?",
+       "choices": [
+        "So you can talk first",
+        "So the speaker can finish"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Waiting shows you are listening.",
+       "hint": "Think about the person talking.",
+       "inShort": false,
+       "id": "s73-core-16"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scope-74",
+   "number": 74,
+   "title": "Oops! Fixing an interruption",
+   "unit": "SCOPE Unit 12: Blurting & Interrupting",
+   "program": "SCOPE",
+   "skill": "Repairing interruptions; knowing urgent from not",
+   "goal": "I can fix it when I interrupt and know what can't wait.",
+   "slpNotes": "Normalize interrupting: everyone does it, and the skill is noticing and fixing it. Model the full repair: \"Oops, sorry. Go ahead,\" then actually stop and listen; contrast with a fake fix (\"Sorry, anyway…\"). Teach the safety rule: hurt, unsafe, sick, or emergencies can't wait, but still use \"Excuse me\" when you can. Help the student explain why each sort item can or can't wait.\n\nAccept reasonable interpretations supported by the clues. Faces, bodies, and tone are possible clues, not proof. Asking the person is always a valid strategy.",
+   "standards": [
+    "C.2",
+    "C.6",
+    "C.7"
+   ],
+   "status": "ready",
+   "origin": "SCOPE Perspective Lab (new unit)",
+   "contentRev": 1,
+   "media": [],
+   "video": {
+    "url": "",
+    "title": "",
+    "description": "",
+    "pauseNotes": ""
+   },
+   "sets": [
+    {
+     "id": "core",
+     "name": "Core lesson",
+     "cards": [
+      {
+       "role": "warmup",
+       "kind": "choice",
+       "heading": "Warm-up",
+       "question": "Kai stops talking and looks around. What might that mean?",
+       "choices": [
+        "He is mad at you.",
+        "He might be done. You can join in."
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "A stop and a look around can be a pause. It may be your turn.",
+       "hint": "Think about Look for the pause.",
+       "inShort": false,
+       "id": "s74-core-01"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "S",
+       "heading": "See",
+       "inShort": true,
+       "context": "Hallway before class. Zoe tells Ava that her dog is sick. Ben walks up. He talks before Zoe is done.",
+       "says": [
+        {
+         "who": "Zoe",
+         "text": "The vet said he has to stay there, and I'm really—"
+        },
+        {
+         "who": "Ben",
+         "text": "Hey! Did you guys see the game last night?"
+        }
+       ],
+       "question": "What is happening?",
+       "sampleAnswer": "Zoe is telling Ava about her sick dog. Ben cuts in about a game.",
+       "hint": "What is Zoe talking about? What does Ben do?",
+       "id": "s74-core-02"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "C",
+       "heading": "Clues",
+       "inShort": true,
+       "context": "Hallway before class. Zoe tells Ava that her dog is sick. Ben walks up. He talks before Zoe is done.",
+       "says": [
+        {
+         "who": "Zoe",
+         "text": "The vet said he has to stay there, and I'm really—"
+        },
+        {
+         "who": "Ben",
+         "text": "Hey! Did you guys see the game last night?"
+        }
+       ],
+       "question": "What clues show Zoe was not done?",
+       "sampleAnswer": "She stopped in the middle of a sentence. She was talking about something sad.",
+       "hint": "Look at how Zoe's words end.",
+       "id": "s74-core-03"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "O",
+       "heading": "Others know",
+       "inShort": false,
+       "context": "Hallway before class. Zoe tells Ava that her dog is sick. Ben walks up. He talks before Zoe is done.",
+       "says": [
+        {
+         "who": "Zoe",
+         "text": "The vet said he has to stay there, and I'm really—"
+        },
+        {
+         "who": "Ben",
+         "text": "Hey! Did you guys see the game last night?"
+        }
+       ],
+       "question": "Ben did not know about the dog. How might Zoe feel now?",
+       "sampleAnswer": "Cut off. Maybe sad that no one is listening.",
+       "hint": "Zoe was sharing something hard. Then Ben cut in.",
+       "id": "s74-core-04"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "P",
+       "heading": "Possible meanings",
+       "inShort": true,
+       "context": "Hallway before class. Zoe tells Ava that her dog is sick. Ben walks up. He talks before Zoe is done.",
+       "says": [
+        {
+         "who": "Zoe",
+         "text": "The vet said he has to stay there, and I'm really—"
+        },
+        {
+         "who": "Ben",
+         "text": "Hey! Did you guys see the game last night?"
+        }
+       ],
+       "question": "Why might Ben have cut in? Give 2 ideas.",
+       "sampleIdeas": [
+        "He was excited about the game.",
+        "He did not see Zoe was talking.",
+        "He did not know it was sad news."
+       ],
+       "hint": "Think about what Ben saw and felt.",
+       "id": "s74-core-05"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "E",
+       "heading": "Engage",
+       "inShort": true,
+       "context": "Hallway before class. Zoe tells Ava that her dog is sick. Ben walks up. He talks before Zoe is done.",
+       "says": [
+        {
+         "who": "Zoe",
+         "text": "The vet said he has to stay there, and I'm really—"
+        },
+        {
+         "who": "Ben",
+         "text": "Hey! Did you guys see the game last night?"
+        }
+       ],
+       "question": "What can Ben say and do to fix it?",
+       "sampleAnswer": "“Oops, sorry. Go ahead.” Then listen until Zoe is done.",
+       "hint": "What words fix it? What does Ben do after?",
+       "id": "s74-core-06"
+      },
+      {
+       "role": "discussion",
+       "kind": "open",
+       "heading": "Talk it through",
+       "question": "Has someone cut you off? How did it feel?",
+       "prompts": [
+        "What can you say after you interrupt someone?"
+       ],
+       "starters": [
+        "I felt…",
+        "It helped when…",
+        "I can say, “Oops…",
+        "After that, I…"
+       ],
+       "inShort": true,
+       "id": "s74-core-07"
+      },
+      {
+       "role": "practice",
+       "kind": "sort",
+       "heading": "Fix it or interrupt now?",
+       "question": "Interrupt now, or can it wait? Tap a card, then tap a box.",
+       "sort": {
+        "bins": [
+         "Interrupt now",
+         "It can wait"
+        ],
+        "items": [
+         {
+          "text": "Your friend falls and hurts her leg",
+          "bin": 0
+         },
+         {
+          "text": "You want to tell about your new shoes",
+          "bin": 1
+         },
+         {
+          "text": "You smell smoke",
+          "bin": 0
+         },
+         {
+          "text": "You remember a funny joke",
+          "bin": 1
+         },
+         {
+          "text": "A classmate looks sick and might throw up",
+          "bin": 0
+         },
+         {
+          "text": "You want to ask what's for lunch",
+          "bin": 1
+         }
+        ]
+       },
+       "explanation": "Hurt, unsafe, or sick can't wait. Fun news can wait for a pause.",
+       "hint": "Is someone hurt or unsafe?",
+       "inShort": true,
+       "id": "s74-core-08"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Fix it or interrupt now?",
+       "question": "Omar interrupts Mr. Cruz. Omar says, “Oops, sorry.” What should he do next?",
+       "choices": [
+        "Keep talking",
+        "Walk away",
+        "Say “Go ahead” and let him finish"
+       ],
+       "correct": [
+        2
+       ],
+       "explanation": "A real fix gives the turn back.",
+       "hint": "Whose turn is it after “sorry”?",
+       "inShort": true,
+       "id": "s74-core-09"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Fix it or interrupt now?",
+       "question": "Coach Kim is talking to the team. Jay sees Kai on the floor, holding his ankle. What should Jay do?",
+       "choices": [
+        "Wait until Coach is done",
+        "Say, “Excuse me, Coach! Kai is hurt!”",
+        "Tell Kai to wait"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Someone is hurt. That is OK to interrupt right away. He still says “Excuse me.”",
+       "hint": "Is someone hurt?",
+       "inShort": true,
+       "id": "s74-core-10"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Fix it or interrupt now?",
+       "question": "Ben cut off Lily. Listen to his fix. Is it a real fix?",
+       "choices": [
+        "Yes. He let her talk.",
+        "No. He kept talking."
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "He said sorry, then kept going. A real fix lets Lily finish.",
+       "hint": "After “sorry,” who talks?",
+       "inShort": false,
+       "line": "Sorry. Anyway, so I was saying…",
+       "needsModeling": true,
+       "modeling": {
+        "say": "Rushed, not a real fix",
+        "how": "Say “sorry” fast and flat. Keep talking right away. Don't look at the student."
+       },
+       "id": "s74-core-11"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Fix it or interrupt now?",
+       "question": "Mr. Cruz is helping another student. Lily forgot her homework. Should she interrupt now?",
+       "choices": [
+        "No. It can wait for a pause.",
+        "Yes, right now."
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Forgot homework is not an emergency. She can wait, then say “Excuse me.”",
+       "hint": "Is anyone hurt or unsafe?",
+       "inShort": false,
+       "id": "s74-core-12"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "You cut someone off. What can you say?",
+       "choices": [
+        "Nothing. Keep going.",
+        "“Oops, sorry. Go ahead.”"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "That fixes it and gives the turn back.",
+       "hint": "Which one gives the turn back?",
+       "inShort": true,
+       "id": "s74-core-13"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "When is it OK to interrupt right away?",
+       "choices": [
+        "You want to share news",
+        "Someone is hurt"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Hurt or unsafe can't wait.",
+       "hint": "Which one can't wait?",
+       "inShort": true,
+       "id": "s74-core-14"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "Mom is talking on the phone. The smoke alarm goes off. Do you wait?",
+       "choices": [
+        "No. Tell her now.",
+        "Yes. Wait for a pause."
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "A smoke alarm is urgent. Tell her right away.",
+       "hint": "Is this safe or unsafe?",
+       "inShort": true,
+       "id": "s74-core-15"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "After you say “Go ahead,” what do you do?",
+       "choices": [
+        "Start talking again",
+        "Let them finish"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Listen until they are done.",
+       "hint": "What does “Go ahead” mean?",
+       "inShort": false,
+       "id": "s74-core-16"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scope-75",
+   "number": 75,
+   "title": "Take turns talking",
+   "unit": "SCOPE Unit 12: Blurting & Interrupting",
+   "program": "SCOPE",
+   "skill": "Taking turns in a conversation",
+   "goal": "I can keep my turn short and pass the turn to others.",
+   "slpNotes": "This lesson moves from not cutting in to sharing the talk once you are in. Use the ball image: say a little, then pass it with a question like \"What about you?\" Model Jay's line as one long, breathless story, then model a short version that ends with a question so the student hears the difference. Talk about noticing who has not had a turn and inviting them in. Keep it kind: people hog the talk when they are excited, not to be rude.\n\nAccept reasonable interpretations supported by the clues. Faces, bodies, and tone are possible clues, not proof. Asking the person is always a valid strategy.",
+   "standards": [
+    "C.2",
+    "C.6",
+    "C.7"
+   ],
+   "status": "ready",
+   "origin": "SCOPE Perspective Lab (new unit)",
+   "contentRev": 1,
+   "media": [],
+   "video": {
+    "url": "",
+    "title": "",
+    "description": "",
+    "pauseNotes": ""
+   },
+   "sets": [
+    {
+     "id": "core",
+     "name": "Core lesson",
+     "cards": [
+      {
+       "role": "warmup",
+       "kind": "choice",
+       "heading": "Warm-up",
+       "question": "Rosa cuts off Omar. She says, “Oops, sorry. Go ahead.” Then she listens. Is that a good fix?",
+       "choices": [
+        "No. She should keep talking.",
+        "Yes. She gave Omar his turn back."
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "She said sorry and let Omar finish. That fixes it.",
+       "hint": "Think about Fix it. Who gets to talk now?",
+       "inShort": false,
+       "id": "s75-core-01"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "S",
+       "heading": "See",
+       "inShort": true,
+       "image": "assets/img/scene-outside-02.webp",
+       "imageAlt": "Outside school: Jay and Omar laugh at Jay's phone. Kai stands nearby with his hands in his pockets.",
+       "context": "After school. Jay shows Omar videos from his weekend. Jay talks and talks. Kai stands with them. He has not had a turn.",
+       "says": [
+        {
+         "who": "Jay",
+         "text": "And then I went down the giant slide, and look at this one, and then…"
+        },
+        {
+         "who": "Kai",
+         "kind": "think",
+         "text": "I went to the lake this weekend. Will I get a turn?"
+        }
+       ],
+       "question": "What is happening?",
+       "sampleAnswer": "Jay is telling a long story about his weekend. Kai has not had a turn.",
+       "hint": "Who is talking? Who has not talked yet?",
+       "id": "s75-core-02"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "C",
+       "heading": "Clues",
+       "inShort": true,
+       "image": "assets/img/scene-outside-02.webp",
+       "imageAlt": "Outside school: Jay and Omar laugh at Jay's phone. Kai stands nearby with his hands in his pockets.",
+       "context": "After school. Jay shows Omar videos from his weekend. Jay talks and talks. Kai stands with them. He has not had a turn.",
+       "says": [
+        {
+         "who": "Jay",
+         "text": "And then I went down the giant slide, and look at this one, and then…"
+        },
+        {
+         "who": "Kai",
+         "kind": "think",
+         "text": "I went to the lake this weekend. Will I get a turn?"
+        }
+       ],
+       "question": "What clues show Kai has not had a turn?",
+       "sampleAnswer": "Jay keeps saying “and then.” He only talks to Omar. Kai has his hands in his pockets and an unsure face.",
+       "line": "And then I went down the giant slide, and look at this one, and then…",
+       "needsModeling": true,
+       "modeling": {
+        "say": "Still going",
+        "how": "Fast and excited. Voice stays up. Don't stop for a breath."
+       },
+       "hint": "Listen to Jay. Then look at Kai's hands and face.",
+       "id": "s75-core-03"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "O",
+       "heading": "Others know",
+       "inShort": true,
+       "image": "assets/img/scene-outside-02.webp",
+       "imageAlt": "Outside school: Jay and Omar laugh at Jay's phone. Kai stands nearby with his hands in his pockets.",
+       "context": "After school. Jay shows Omar videos from his weekend. Jay talks and talks. Kai stands with them. He has not had a turn.",
+       "says": [
+        {
+         "who": "Jay",
+         "text": "And then I went down the giant slide, and look at this one, and then…"
+        },
+        {
+         "who": "Kai",
+         "kind": "think",
+         "text": "I went to the lake this weekend. Will I get a turn?"
+        }
+       ],
+       "question": "How might Kai feel? What does Jay not know?",
+       "sampleAnswer": "Kai may feel left out or bored. Jay may not know Kai has a story too.",
+       "hint": "Think about Kai. He has a story too.",
+       "id": "s75-core-04"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "P",
+       "heading": "Possible meanings",
+       "inShort": true,
+       "image": "assets/img/scene-outside-02.webp",
+       "imageAlt": "Outside school: Jay and Omar laugh at Jay's phone. Kai stands nearby with his hands in his pockets.",
+       "context": "After school. Jay shows Omar videos from his weekend. Jay talks and talks. Kai stands with them. He has not had a turn.",
+       "says": [
+        {
+         "who": "Jay",
+         "text": "And then I went down the giant slide, and look at this one, and then…"
+        },
+        {
+         "who": "Kai",
+         "kind": "think",
+         "text": "I went to the lake this weekend. Will I get a turn?"
+        }
+       ],
+       "question": "Why might Jay keep talking? Give 2 ideas.",
+       "sampleIdeas": [
+        "He is excited about his trip.",
+        "He did not notice Kai has not talked.",
+        "He thinks his friends want to hear it all."
+       ],
+       "bestIdea": 1,
+       "hint": "Think about how Jay feels about his weekend.",
+       "id": "s75-core-05"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "E",
+       "heading": "Engage",
+       "inShort": true,
+       "image": "assets/img/scene-outside-02.webp",
+       "imageAlt": "Outside school: Jay and Omar laugh at Jay's phone. Kai stands nearby with his hands in his pockets.",
+       "context": "After school. Jay shows Omar videos from his weekend. Jay talks and talks. Kai stands with them. He has not had a turn.",
+       "says": [
+        {
+         "who": "Jay",
+         "text": "And then I went down the giant slide, and look at this one, and then…"
+        },
+        {
+         "who": "Kai",
+         "kind": "think",
+         "text": "I went to the lake this weekend. Will I get a turn?"
+        }
+       ],
+       "question": "What can Jay do to pass the turn?",
+       "sampleAnswer": "Keep it short. Then ask, “What did you do this weekend, Kai?”",
+       "hint": "How can Jay give Kai a turn?",
+       "id": "s75-core-06"
+      },
+      {
+       "role": "discussion",
+       "kind": "open",
+       "heading": "Talk it through",
+       "question": "Why is talking with friends like passing a ball?",
+       "prompts": [
+        "How can you tell someone has not had a turn?"
+       ],
+       "starters": [
+        "When one person keeps the ball…",
+        "I can pass the turn by…",
+        "I can tell someone has not talked when…",
+        "I can ask, “What about…"
+       ],
+       "inShort": true,
+       "id": "s75-core-07"
+      },
+      {
+       "role": "practice",
+       "kind": "sort",
+       "heading": "Pass the turn",
+       "question": "Takes turns, or hogs the talk? Tap a card, then tap a box.",
+       "sort": {
+        "bins": [
+         "Takes turns",
+         "Hogs the talk"
+        ],
+        "items": [
+         {
+          "text": "Tells a short story, then asks, “What about you?”",
+          "bin": 0
+         },
+         {
+          "text": "Tells one long story all through lunch",
+          "bin": 1
+         },
+         {
+          "text": "Asks a quiet friend, “What do you think?”",
+          "bin": 0
+         },
+         {
+          "text": "Turns every topic back to himself",
+          "bin": 1
+         },
+         {
+          "text": "Listens, then adds one idea",
+          "bin": 0
+         },
+         {
+          "text": "Answers every question for the whole group",
+          "bin": 1
+         }
+        ]
+       },
+       "explanation": "Taking turns means everyone gets to talk. Hogging leaves no turn for others.",
+       "hint": "Does everyone get a turn to talk?",
+       "inShort": true,
+       "id": "s75-core-08"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Pass the turn",
+       "question": "Listen to Lily. What did she do at the end?",
+       "choices": [
+        "Kept talking about herself",
+        "Changed the topic",
+        "Passed the turn with a question"
+       ],
+       "correct": [
+        2
+       ],
+       "explanation": "She asked a question. Now it is your turn.",
+       "hint": "What did she ask at the end?",
+       "inShort": true,
+       "line": "I got a new puppy. She is so tiny. Do you have a pet?",
+       "needsModeling": true,
+       "modeling": {
+        "say": "Friendly",
+        "how": "Warm voice. Stop at the end. Look at the student and wait."
+       },
+       "id": "s75-core-09"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Pass the turn",
+       "question": "Four kids talk at lunch. Rosa has not said anything. What can Ava say?",
+       "choices": [
+        "“Rosa never talks.”",
+        "“Rosa, what do you think?”",
+        "Nothing. Just keep talking."
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Asking Rosa invites her in. Now she gets a turn.",
+       "hint": "Who has not had a turn yet?",
+       "inShort": true,
+       "id": "s75-core-10"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Pass the turn",
+       "question": "Zoe says, “I'm nervous about my piano show.” What keeps the turn on Zoe?",
+       "choices": [
+        "“I play drums. I'm really good. One time I…”",
+        "“Oh no. When is it?”",
+        "“Piano is boring.”"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "A question about her show keeps the talk on Zoe.",
+       "hint": "Whose topic is it? Who is it about?",
+       "inShort": false,
+       "id": "s75-core-11"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Pass the turn",
+       "question": "Omar tells one long story for all of lunch. How might his friends feel? Pick all that fit.",
+       "choices": [
+        "Bored",
+        "Left out",
+        "Happy they never get to talk"
+       ],
+       "correct": [
+        0,
+        1
+       ],
+       "explanation": "They had things to say too. They may feel bored or left out.",
+       "hint": "Think about the friends who did not get a turn.",
+       "inShort": false,
+       "id": "s75-core-12"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "A good talk with friends is like…",
+       "choices": [
+        "One person giving a speech",
+        "Passing a ball back and forth"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Each person talks a little, then passes the turn.",
+       "hint": "Does one person keep it, or does it go back and forth?",
+       "inShort": true,
+       "id": "s75-core-13"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "You told your news. How can you pass the turn?",
+       "choices": [
+        "Tell another story",
+        "Ask, “What about you?”"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "A question gives the turn to your friend.",
+       "hint": "Which one lets your friend talk?",
+       "inShort": true,
+       "id": "s75-core-14"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "In a group, Kai has not talked yet. What can you do?",
+       "choices": [
+        "Ask, “What do you think, Kai?”",
+        "Talk faster so you finish"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Asking Kai invites him in.",
+       "hint": "How can you give Kai a turn?",
+       "inShort": true,
+       "id": "s75-core-15"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "Jay talks about his game all lunch. No one else gets a turn. This is…",
+       "choices": [
+        "Taking turns",
+        "Hogging the talk"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Jay kept every turn. Others did not get to talk.",
+       "hint": "Did anyone else get to talk?",
+       "inShort": false,
+       "id": "s75-core-16"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scope-76",
+   "number": 76,
+   "title": "Unit 12 check",
+   "unit": "SCOPE Unit 12: Blurting & Interrupting",
+   "program": "SCOPE",
+   "skill": "Reviewing blurting and interrupting strategies",
+   "goal": "I can notice blurting and interrupting and pick a strategy.",
+   "slpNotes": "This is the unit check. It covers Lessons 1–7. The 8 check cards cover each lesson: what blurting is, what interrupting is, Hold the thought / Save it, Raise and wait, Look for the pause with join-in words, Fix it plus when it's OK to interrupt, and Take turns talking. Use the explore scenario to have the student name a strategy and explain how blurting lands for Rosa and Mr. Cruz. Keep it kind: everyone blurts sometimes.\n\nAccept reasonable interpretations supported by the clues. Faces, bodies, and tone are possible clues, not proof. Asking the person is always a valid strategy.",
+   "standards": [
+    "C.2",
+    "C.6"
+   ],
+   "status": "ready",
+   "origin": "SCOPE Perspective Lab (new unit)",
+   "contentRev": 1,
+   "media": [],
+   "video": {
+    "url": "",
+    "title": "",
+    "description": "",
+    "pauseNotes": ""
+   },
+   "sets": [
+    {
+     "id": "core",
+     "name": "Core lesson",
+     "cards": [
+      {
+       "role": "warmup",
+       "kind": "choice",
+       "heading": "Warm-up",
+       "question": "Which one is blurting?",
+       "choices": [
+        "Raising your hand and waiting",
+        "Calling out the answer without a turn"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Blurting is talking out when it is not your turn.",
+       "hint": "Which one waits for a turn?",
+       "inShort": false,
+       "id": "s76-core-01"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "S",
+       "heading": "See",
+       "inShort": true,
+       "image": "assets/img/scene-class-10.webp",
+       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits with her chin on her hand, confused.",
+       "context": "Math class. Mr. Cruz is teaching. Rosa is stuck and still thinking. Kai knows the answer. He wants to shout it out.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "First, we take 7 away from both sides. Then…"
+        },
+        {
+         "who": "Kai",
+         "kind": "think",
+         "text": "It's 5! I know it! I want to say it!"
+        }
+       ],
+       "question": "What is happening?",
+       "sampleAnswer": "Mr. Cruz is teaching. Rosa is still thinking. Kai wants to shout the answer.",
+       "hint": "Who is teaching? Who is stuck? What does Kai want?",
+       "id": "s76-core-02"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "C",
+       "heading": "Clues",
+       "inShort": true,
+       "image": "assets/img/scene-class-10.webp",
+       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits with her chin on her hand, confused.",
+       "context": "Math class. Mr. Cruz is teaching. Rosa is stuck and still thinking. Kai knows the answer. He wants to shout it out.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "First, we take 7 away from both sides. Then…"
+        },
+        {
+         "who": "Kai",
+         "kind": "think",
+         "text": "It's 5! I know it! I want to say it!"
+        }
+       ],
+       "question": "What clues tell Kai it is not his turn?",
+       "sampleAnswer": "Mr. Cruz is still talking. He has not called on anyone.",
+       "hint": "Is Mr. Cruz done? Did he call on Kai?",
+       "id": "s76-core-03"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "O",
+       "heading": "Others know",
+       "inShort": false,
+       "image": "assets/img/scene-class-10.webp",
+       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits with her chin on her hand, confused.",
+       "context": "Math class. Mr. Cruz is teaching. Rosa is stuck and still thinking. Kai knows the answer. He wants to shout it out.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "First, we take 7 away from both sides. Then…"
+        },
+        {
+         "who": "Kai",
+         "kind": "think",
+         "text": "It's 5! I know it! I want to say it!"
+        }
+       ],
+       "question": "If Kai shouts it, how might Rosa and Mr. Cruz feel?",
+       "sampleAnswer": "Rosa loses her time to think. Mr. Cruz loses his place in the lesson.",
+       "hint": "Think about Rosa's thinking time.",
+       "id": "s76-core-04"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "P",
+       "heading": "Possible meanings",
+       "inShort": true,
+       "image": "assets/img/scene-class-10.webp",
+       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits with her chin on her hand, confused.",
+       "context": "Math class. Mr. Cruz is teaching. Rosa is stuck and still thinking. Kai knows the answer. He wants to shout it out.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "First, we take 7 away from both sides. Then…"
+        },
+        {
+         "who": "Kai",
+         "kind": "think",
+         "text": "It's 5! I know it! I want to say it!"
+        }
+       ],
+       "question": "Why might Kai want to shout it? Give 2 ideas.",
+       "sampleIdeas": [
+        "He is excited he knows it.",
+        "He wants to help Rosa.",
+        "He is afraid he will forget."
+       ],
+       "hint": "Blurting often comes from a good place. What could it be?",
+       "id": "s76-core-05"
+      },
+      {
+       "role": "explore",
+       "kind": "open",
+       "step": "E",
+       "heading": "Engage",
+       "inShort": true,
+       "image": "assets/img/scene-class-10.webp",
+       "imageAlt": "Classroom: Mr. Cruz points at 3x + 7 = 22 on the board. Rosa sits with her chin on her hand, confused.",
+       "context": "Math class. Mr. Cruz is teaching. Rosa is stuck and still thinking. Kai knows the answer. He wants to shout it out.",
+       "says": [
+        {
+         "who": "Mr. Cruz",
+         "text": "First, we take 7 away from both sides. Then…"
+        },
+        {
+         "who": "Kai",
+         "kind": "think",
+         "text": "It's 5! I know it! I want to say it!"
+        }
+       ],
+       "question": "Which strategy can Kai use?",
+       "sampleAnswer": "Stop – Think – Wait. Hold the thought: squeeze a fist and count to 3. Then raise and wait.",
+       "hint": "Name one strategy from this unit.",
+       "id": "s76-core-06"
+      },
+      {
+       "role": "discussion",
+       "kind": "open",
+       "heading": "Talk it through",
+       "question": "Which strategy works best for you? Why?",
+       "prompts": [
+        "When is it hard to wait your turn?"
+       ],
+       "starters": [
+        "My best strategy is…",
+        "It helps because…",
+        "It is hard to wait when…"
+       ],
+       "inShort": true,
+       "id": "s76-core-07"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Pick a strategy",
+       "question": "Quiet test time. You remember a funny story. Which strategy fits?",
+       "choices": [
+        "Tell the person next to you",
+        "Save it: jot a key word for later",
+        "Raise your hand and tell it"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Test time is quiet. Save it for later.",
+       "hint": "Is it a time to talk?",
+       "inShort": true,
+       "id": "s76-core-08"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Pick a strategy",
+       "question": "Jay is mid-sentence. Omar feels the urge to talk. What can Omar do?",
+       "choices": [
+        "Talk over Jay",
+        "Hold the thought: squeeze a fist, count to 3"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Holding the thought helps Omar wait for the pause.",
+       "hint": "Jay is not done yet.",
+       "inShort": true,
+       "id": "s76-core-09"
+      },
+      {
+       "role": "practice",
+       "kind": "choice",
+       "heading": "Pick a strategy",
+       "question": "Your hand was up. Mr. Cruz called on Lily. What now?",
+       "choices": [
+        "Say your idea anyway",
+        "Put your head down",
+        "Keep your idea. Save it or tell him later."
+       ],
+       "correct": [
+        2
+       ],
+       "explanation": "Not called on is OK. You can save it.",
+       "hint": "Can your idea wait?",
+       "inShort": true,
+       "id": "s76-core-10"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "Ben calls out the answer before Mr. Cruz asks anyone. This is…",
+       "choices": [
+        "Raising his hand",
+        "Blurting"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "He talked out without a turn.",
+       "hint": "Did he wait for a turn?",
+       "inShort": true,
+       "id": "s76-core-11"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "Lily is still talking. Kai starts talking over her. This is…",
+       "choices": [
+        "Interrupting",
+        "Waiting"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Talking while someone is still talking is interrupting.",
+       "hint": "Was Lily done?",
+       "inShort": true,
+       "id": "s76-core-12"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "It is not your turn. You squeeze your fist and count to 3. This is…",
+       "choices": [
+        "Save it",
+        "Hold the thought"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Squeeze and count helps you hold the thought.",
+       "hint": "Squeeze, count, breathe. Which strategy?",
+       "inShort": true,
+       "id": "s76-core-13"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "In class, your hand is up. When can you talk?",
+       "choices": [
+        "Right away",
+        "When the teacher calls on you"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Hand up means wait. Talk when you are called on.",
+       "hint": "Think about Raise and wait.",
+       "inShort": true,
+       "id": "s76-core-14"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "Friends are talking. When can you join in?",
+       "choices": [
+        "At a pause, with “Can I add something?”",
+        "In the middle of a sentence"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "Wait for the pause. Use polite words.",
+       "hint": "When does the speaker stop?",
+       "inShort": true,
+       "id": "s76-core-15"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "You cut off Rosa. What can you say?",
+       "choices": [
+        "“Anyway…”",
+        "“Oops, sorry. Go ahead.”"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "That fixes it and gives Rosa her turn.",
+       "hint": "Which one gives the turn back?",
+       "inShort": true,
+       "id": "s76-core-16"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "Mr. Cruz is talking. Ava falls and is hurt. What do you do?",
+       "choices": [
+        "Wait for a pause",
+        "Say, “Excuse me! Ava is hurt!”"
+       ],
+       "correct": [
+        1
+       ],
+       "explanation": "Someone is hurt. That can't wait.",
+       "hint": "Is someone hurt?",
+       "inShort": false,
+       "id": "s76-core-17"
+      },
+      {
+       "role": "check",
+       "kind": "choice",
+       "heading": "Quick check",
+       "question": "Ben tells a short story. What can he do next to take turns?",
+       "choices": [
+        "Ask, “What about you?”",
+        "Start a new story about himself"
+       ],
+       "correct": [
+        0
+       ],
+       "explanation": "A question passes the turn to his friend.",
+       "hint": "How can Ben give his friend a turn?",
+       "inShort": false,
+       "id": "s76-core-18"
+      }
+     ]
+    }
+   ]
   }
  ],
  "scopeSteps": {

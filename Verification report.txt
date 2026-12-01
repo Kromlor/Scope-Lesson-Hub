@@ -218,3 +218,17 @@ UPDATE: "GO TO A LESSON" INDEX (November 17, 2026) · v2.5
   Unit 11), shown as "Lesson 1: title". Picking one opens that lesson's start screen (a draft opens in the
   editor). SLP-made lessons are listed too. Tested: 12 groups in order, Unit 2 shows Lessons 1–8, picking
   Unit 2 · Lesson 6 opens it.
+
+UPDATE: UNIT 12 BLURTING & INTERRUPTING (December 1, 2026) · v2.6
+- New unit, 8 lessons (Unit 12 · Lessons 1–8): 1 What is blurting? · 2 What is interrupting? · 3 Hold the
+  thought · 4 Raise and wait · 5 Look for the pause · 6 Oops! Fixing an interruption · 7 Take turns talking
+  · 8 Unit 12 check.
+- Strategies taught by name across the unit: Stop – Think – Wait; Hold the thought (squeeze a fist, count to
+  3, slow breath); Save it (sticky note or key word); Raise and wait; Look for the pause + polite join-in words
+  ("Excuse me…", "Can I add something?"); Fix it ("Oops, sorry. Go ahead."); Take turns talking (say a little,
+  then pass the turn: "What about you?"; invite quiet friends in); when it's OK to interrupt right away
+  (someone hurt, unsafe, urgent).
+- Every card has a hint for the Give a hint button; existing SCOPE pictures are reused where they fit (one
+  per lesson on the S-C-O-P-E cards except Lesson 6). New writing: please read through before use.
+- Tests: all 77 lessons previewed (1,234 cards) with no errors; hints checked on all new cards; an older
+  laptop gets the new unit; Go to a lesson lists Unit 12 with Lessons 1–8.

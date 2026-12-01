@@ -11,7 +11,7 @@
       <label class="jump"><span class="sr-only">Go to a lesson</span><select id="jump" aria-label="Go to a lesson"><option value="">Go to a lesson…</option></select></label>
       <span id="savestate" class="savestate" role="status" aria-live="polite"></span>
     </header><main id="view" tabindex="-1">${inner || ''}</main>
-    <footer class="foot">Records are saved only in this browser on this laptop. They do not sync to other computers. Make a backup regularly. · SCOPE Lesson Hub v2.5</footer>`;
+    <footer class="foot">Records are saved only in this browser on this laptop. They do not sync to other computers. Make a backup regularly. · SCOPE Lesson Hub v2.6</footer>`;
     fillJump();
     return H.$('#view');
   };

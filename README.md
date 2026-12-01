@@ -1,6 +1,6 @@
 # SCOPE Lesson Hub
 
-Lesson hub for middle school speech-language sessions (one laptop, one or two students). A pre-lesson with intro slides ("Meet SCOPE", presented right in the hub; PowerPoint copy in `slides/`) plus 68 SCOPE lessons across 11 units: clues and context, multiple interpretations, reading between the lines, relating experiences, solving problems, speaking up, fact vs. opinion, being wrong vs. being different, idioms and sarcasm, interpersonal negotiation, and figurative language.
+Lesson hub for middle school speech-language sessions (one laptop, one or two students). A pre-lesson with intro slides ("Meet SCOPE", presented right in the hub; PowerPoint copy in `slides/`) plus 76 SCOPE lessons across 12 units: clues and context, multiple interpretations, reading between the lines, relating experiences, solving problems, speaking up, fact vs. opinion, being wrong vs. being different, idioms and sarcasm, interpersonal negotiation, figurative language, and blurting & interrupting.
 
 **Open the app:** https://kromlor.github.io/Scope-Lesson-Hub/
 
